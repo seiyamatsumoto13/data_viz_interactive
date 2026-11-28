@@ -1,0 +1,3554 @@
+[
+  {
+    "Date":"1989:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.5119600413,
+    "average_share":0.2509411062
+  },
+  {
+    "Date":"1989:Q3",
+    "group":"Middle 40%",
+    "group_share":35.6885144279,
+    "average_share":3.1875773018
+  },
+  {
+    "Date":"1989:Q3",
+    "group":"Next 9%",
+    "group_share":37.9931227787,
+    "average_share":15.0818538599
+  },
+  {
+    "Date":"1989:Q3",
+    "group":"Top 1%",
+    "group_share":22.806402752,
+    "average_share":81.4796277321
+  },
+  {
+    "Date":"1989:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.4119381589,
+    "average_share":0.2425181102
+  },
+  {
+    "Date":"1989:Q4",
+    "group":"Middle 40%",
+    "group_share":35.7057524186,
+    "average_share":3.172424
+  },
+  {
+    "Date":"1989:Q4",
+    "group":"Next 9%",
+    "group_share":37.9187968451,
+    "average_share":14.9735600336
+  },
+  {
+    "Date":"1989:Q4",
+    "group":"Top 1%",
+    "group_share":22.9635125774,
+    "average_share":81.6114978562
+  },
+  {
+    "Date":"1990:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.5176880473,
+    "average_share":0.2517591075
+  },
+  {
+    "Date":"1990:Q1",
+    "group":"Middle 40%",
+    "group_share":36.0019247615,
+    "average_share":3.220798833
+  },
+  {
+    "Date":"1990:Q1",
+    "group":"Next 9%",
+    "group_share":37.6941564339,
+    "average_share":14.9875067155
+  },
+  {
+    "Date":"1990:Q1",
+    "group":"Top 1%",
+    "group_share":22.7862307574,
+    "average_share":81.539935344
+  },
+  {
+    "Date":"1990:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.3718858351,
+    "average_share":0.2401099753
+  },
+  {
+    "Date":"1990:Q2",
+    "group":"Middle 40%",
+    "group_share":36.0559181101,
+    "average_share":3.2094004769
+  },
+  {
+    "Date":"1990:Q2",
+    "group":"Next 9%",
+    "group_share":37.6367096663,
+    "average_share":14.8893755755
+  },
+  {
+    "Date":"1990:Q2",
+    "group":"Top 1%",
+    "group_share":22.9354863885,
+    "average_share":81.6611139723
+  },
+  {
+    "Date":"1990:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.5425265539,
+    "average_share":0.2565836662
+  },
+  {
+    "Date":"1990:Q3",
+    "group":"Middle 40%",
+    "group_share":36.5828169825,
+    "average_share":3.3120970157
+  },
+  {
+    "Date":"1990:Q3",
+    "group":"Next 9%",
+    "group_share":37.4029255615,
+    "average_share":15.0504317902
+  },
+  {
+    "Date":"1990:Q3",
+    "group":"Top 1%",
+    "group_share":22.4717309021,
+    "average_share":81.380887528
+  },
+  {
+    "Date":"1990:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.5811700094,
+    "average_share":0.2560799119
+  },
+  {
+    "Date":"1990:Q4",
+    "group":"Middle 40%",
+    "group_share":36.3280124533,
+    "average_share":3.2471490472
+  },
+  {
+    "Date":"1990:Q4",
+    "group":"Next 9%",
+    "group_share":37.2391664439,
+    "average_share":14.7937412692
+  },
+  {
+    "Date":"1990:Q4",
+    "group":"Top 1%",
+    "group_share":22.8516510934,
+    "average_share":81.7030297718
+  },
+  {
+    "Date":"1991:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.5414434649,
+    "average_share":0.2503427217
+  },
+  {
+    "Date":"1991:Q1",
+    "group":"Middle 40%",
+    "group_share":36.1594550687,
+    "average_share":3.1951153846
+  },
+  {
+    "Date":"1991:Q1",
+    "group":"Next 9%",
+    "group_share":37.1037995677,
+    "average_share":14.5713750508
+  },
+  {
+    "Date":"1991:Q1",
+    "group":"Top 1%",
+    "group_share":23.1953018988,
+    "average_share":81.9831668429
+  },
+  {
+    "Date":"1991:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.5456799633,
+    "average_share":0.2514601977
+  },
+  {
+    "Date":"1991:Q2",
+    "group":"Middle 40%",
+    "group_share":36.383363472,
+    "average_share":3.2253925428
+  },
+  {
+    "Date":"1991:Q2",
+    "group":"Next 9%",
+    "group_share":36.957070211,
+    "average_share":14.5611189399
+  },
+  {
+    "Date":"1991:Q2",
+    "group":"Top 1%",
+    "group_share":23.1138863537,
+    "average_share":81.9620283195
+  },
+  {
+    "Date":"1991:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.7337048577,
+    "average_share":0.2648797217
+  },
+  {
+    "Date":"1991:Q3",
+    "group":"Middle 40%",
+    "group_share":36.4650425183,
+    "average_share":3.23366826
+  },
+  {
+    "Date":"1991:Q3",
+    "group":"Next 9%",
+    "group_share":36.6703341003,
+    "average_share":14.452769895
+  },
+  {
+    "Date":"1991:Q3",
+    "group":"Top 1%",
+    "group_share":23.1309185237,
+    "average_share":82.0486821233
+  },
+  {
+    "Date":"1991:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.7263584565,
+    "average_share":0.2601766877
+  },
+  {
+    "Date":"1991:Q4",
+    "group":"Middle 40%",
+    "group_share":36.1735476175,
+    "average_share":3.1570747661
+  },
+  {
+    "Date":"1991:Q4",
+    "group":"Next 9%",
+    "group_share":36.4883963401,
+    "average_share":14.1535708248
+  },
+  {
+    "Date":"1991:Q4",
+    "group":"Top 1%",
+    "group_share":23.6116975859,
+    "average_share":82.4291777213
+  },
+  {
+    "Date":"1992:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.8031026173,
+    "average_share":0.2670519627
+  },
+  {
+    "Date":"1992:Q1",
+    "group":"Middle 40%",
+    "group_share":36.3966185956,
+    "average_share":3.1946904314
+  },
+  {
+    "Date":"1992:Q1",
+    "group":"Next 9%",
+    "group_share":36.3421567726,
+    "average_share":14.1773781287
+  },
+  {
+    "Date":"1992:Q1",
+    "group":"Top 1%",
+    "group_share":23.4581220144,
+    "average_share":82.3608794771
+  },
+  {
+    "Date":"1992:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.8566780432,
+    "average_share":0.2736983161
+  },
+  {
+    "Date":"1992:Q2",
+    "group":"Middle 40%",
+    "group_share":36.6194145355,
+    "average_share":3.2484796441
+  },
+  {
+    "Date":"1992:Q2",
+    "group":"Next 9%",
+    "group_share":36.3763826546,
+    "average_share":14.3418687817
+  },
+  {
+    "Date":"1992:Q2",
+    "group":"Top 1%",
+    "group_share":23.1475247667,
+    "average_share":82.1359532582
+  },
+  {
+    "Date":"1992:Q3",
+    "group":"Bottom 50%",
+    "group_share":4.0717086288,
+    "average_share":0.2907985058
+  },
+  {
+    "Date":"1992:Q3",
+    "group":"Middle 40%",
+    "group_share":36.6665205159,
+    "average_share":3.2733706994
+  },
+  {
+    "Date":"1992:Q3",
+    "group":"Next 9%",
+    "group_share":36.2882542651,
+    "average_share":14.3982280867
+  },
+  {
+    "Date":"1992:Q3",
+    "group":"Top 1%",
+    "group_share":22.9735165902,
+    "average_share":82.0376027081
+  },
+  {
+    "Date":"1992:Q4",
+    "group":"Bottom 50%",
+    "group_share":4.0185072652,
+    "average_share":0.2819487705
+  },
+  {
+    "Date":"1992:Q4",
+    "group":"Middle 40%",
+    "group_share":36.2984165029,
+    "average_share":3.1834874332
+  },
+  {
+    "Date":"1992:Q4",
+    "group":"Next 9%",
+    "group_share":36.1863864689,
+    "average_share":14.1051646232
+  },
+  {
+    "Date":"1992:Q4",
+    "group":"Top 1%",
+    "group_share":23.496689763,
+    "average_share":82.4293991731
+  },
+  {
+    "Date":"1993:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.7777099117,
+    "average_share":0.2603121997
+  },
+  {
+    "Date":"1993:Q1",
+    "group":"Middle 40%",
+    "group_share":36.032291802,
+    "average_share":3.1036148085
+  },
+  {
+    "Date":"1993:Q1",
+    "group":"Next 9%",
+    "group_share":36.1596424569,
+    "average_share":13.8425958354
+  },
+  {
+    "Date":"1993:Q1",
+    "group":"Top 1%",
+    "group_share":24.0303558293,
+    "average_share":82.7934771564
+  },
+  {
+    "Date":"1993:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.7993312762,
+    "average_share":0.2605554693
+  },
+  {
+    "Date":"1993:Q2",
+    "group":"Middle 40%",
+    "group_share":36.0553222765,
+    "average_share":3.0908108341
+  },
+  {
+    "Date":"1993:Q2",
+    "group":"Next 9%",
+    "group_share":35.9543205456,
+    "average_share":13.6984557754
+  },
+  {
+    "Date":"1993:Q2",
+    "group":"Top 1%",
+    "group_share":24.1910259017,
+    "average_share":82.9501779211
+  },
+  {
+    "Date":"1993:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.7778063788,
+    "average_share":0.2565846597
+  },
+  {
+    "Date":"1993:Q3",
+    "group":"Middle 40%",
+    "group_share":35.9864167881,
+    "average_share":3.0551997572
+  },
+  {
+    "Date":"1993:Q3",
+    "group":"Next 9%",
+    "group_share":35.7346491517,
+    "average_share":13.4836667285
+  },
+  {
+    "Date":"1993:Q3",
+    "group":"Top 1%",
+    "group_share":24.5011276814,
+    "average_share":83.2045488546
+  },
+  {
+    "Date":"1993:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.6958660719,
+    "average_share":0.2473911482
+  },
+  {
+    "Date":"1993:Q4",
+    "group":"Middle 40%",
+    "group_share":35.7963165261,
+    "average_share":2.9951341836
+  },
+  {
+    "Date":"1993:Q4",
+    "group":"Next 9%",
+    "group_share":35.547657076,
+    "average_share":13.2192375811
+  },
+  {
+    "Date":"1993:Q4",
+    "group":"Top 1%",
+    "group_share":24.9601603259,
+    "average_share":83.538237087
+  },
+  {
+    "Date":"1994:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.5319757984,
+    "average_share":0.2348155094
+  },
+  {
+    "Date":"1994:Q1",
+    "group":"Middle 40%",
+    "group_share":35.8594278857,
+    "average_share":2.9800422995
+  },
+  {
+    "Date":"1994:Q1",
+    "group":"Next 9%",
+    "group_share":35.4293278712,
+    "average_share":13.0857755687
+  },
+  {
+    "Date":"1994:Q1",
+    "group":"Top 1%",
+    "group_share":25.1792684448,
+    "average_share":83.6993666224
+  },
+  {
+    "Date":"1994:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.4480465735,
+    "average_share":0.2277095313
+  },
+  {
+    "Date":"1994:Q2",
+    "group":"Middle 40%",
+    "group_share":35.9111407327,
+    "average_share":2.9644716404
+  },
+  {
+    "Date":"1994:Q2",
+    "group":"Next 9%",
+    "group_share":35.2383158516,
+    "average_share":12.928576959
+  },
+  {
+    "Date":"1994:Q2",
+    "group":"Top 1%",
+    "group_share":25.4024968422,
+    "average_share":83.8792418693
+  },
+  {
+    "Date":"1994:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.4898075475,
+    "average_share":0.2291689739
+  },
+  {
+    "Date":"1994:Q3",
+    "group":"Middle 40%",
+    "group_share":35.8888216041,
+    "average_share":2.9459376728
+  },
+  {
+    "Date":"1994:Q3",
+    "group":"Next 9%",
+    "group_share":35.0237159229,
+    "average_share":12.7774461444
+  },
+  {
+    "Date":"1994:Q3",
+    "group":"Top 1%",
+    "group_share":25.5976549254,
+    "average_share":84.047447209
+  },
+  {
+    "Date":"1994:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.4738157501,
+    "average_share":0.2252239593
+  },
+  {
+    "Date":"1994:Q4",
+    "group":"Middle 40%",
+    "group_share":35.7235947755,
+    "average_share":2.89516271
+  },
+  {
+    "Date":"1994:Q4",
+    "group":"Next 9%",
+    "group_share":34.782185718,
+    "average_share":12.5283008417
+  },
+  {
+    "Date":"1994:Q4",
+    "group":"Top 1%",
+    "group_share":26.0204037564,
+    "average_share":84.351312489
+  },
+  {
+    "Date":"1995:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.4950214179,
+    "average_share":0.2244855597
+  },
+  {
+    "Date":"1995:Q1",
+    "group":"Middle 40%",
+    "group_share":35.5179546853,
+    "average_share":2.8516520294
+  },
+  {
+    "Date":"1995:Q1",
+    "group":"Next 9%",
+    "group_share":34.6576748136,
+    "average_share":12.3670320287
+  },
+  {
+    "Date":"1995:Q1",
+    "group":"Top 1%",
+    "group_share":26.3293490832,
+    "average_share":84.5568303823
+  },
+  {
+    "Date":"1995:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.5976046903,
+    "average_share":0.2288772993
+  },
+  {
+    "Date":"1995:Q2",
+    "group":"Middle 40%",
+    "group_share":35.484934254,
+    "average_share":2.8219109019
+  },
+  {
+    "Date":"1995:Q2",
+    "group":"Next 9%",
+    "group_share":34.2445094203,
+    "average_share":12.1034093912
+  },
+  {
+    "Date":"1995:Q2",
+    "group":"Top 1%",
+    "group_share":26.6729516353,
+    "average_share":84.8458024077
+  },
+  {
+    "Date":"1995:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.6721519367,
+    "average_share":0.2292200331
+  },
+  {
+    "Date":"1995:Q3",
+    "group":"Middle 40%",
+    "group_share":35.0991753591,
+    "average_share":2.7386646432
+  },
+  {
+    "Date":"1995:Q3",
+    "group":"Next 9%",
+    "group_share":33.9065831129,
+    "average_share":11.7582705948
+  },
+  {
+    "Date":"1995:Q3",
+    "group":"Top 1%",
+    "group_share":27.3220895912,
+    "average_share":85.2738447289
+  },
+  {
+    "Date":"1995:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.558817299,
+    "average_share":0.2211256803
+  },
+  {
+    "Date":"1995:Q4",
+    "group":"Middle 40%",
+    "group_share":34.9437133338,
+    "average_share":2.7140169527
+  },
+  {
+    "Date":"1995:Q4",
+    "group":"Next 9%",
+    "group_share":34.0358087608,
+    "average_share":11.7488959832
+  },
+  {
+    "Date":"1995:Q4",
+    "group":"Top 1%",
+    "group_share":27.4616606063,
+    "average_share":85.3159613838
+  },
+  {
+    "Date":"1996:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.4776746474,
+    "average_share":0.2168945534
+  },
+  {
+    "Date":"1996:Q1",
+    "group":"Middle 40%",
+    "group_share":35.0348029917,
+    "average_share":2.7312999049
+  },
+  {
+    "Date":"1996:Q1",
+    "group":"Next 9%",
+    "group_share":34.1606950981,
+    "average_share":11.8362434944
+  },
+  {
+    "Date":"1996:Q1",
+    "group":"Top 1%",
+    "group_share":27.3268272628,
+    "average_share":85.2155620474
+  },
+  {
+    "Date":"1996:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.4465078559,
+    "average_share":0.2154032079
+  },
+  {
+    "Date":"1996:Q2",
+    "group":"Middle 40%",
+    "group_share":35.0899366444,
+    "average_share":2.7413563361
+  },
+  {
+    "Date":"1996:Q2",
+    "group":"Next 9%",
+    "group_share":34.2103603535,
+    "average_share":11.8784025133
+  },
+  {
+    "Date":"1996:Q2",
+    "group":"Top 1%",
+    "group_share":27.2531951462,
+    "average_share":85.1648379427
+  },
+  {
+    "Date":"1996:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.4528713445,
+    "average_share":0.2172229314
+  },
+  {
+    "Date":"1996:Q3",
+    "group":"Middle 40%",
+    "group_share":35.1969060884,
+    "average_share":2.7678323183
+  },
+  {
+    "Date":"1996:Q3",
+    "group":"Next 9%",
+    "group_share":34.3216840838,
+    "average_share":11.9955829434
+  },
+  {
+    "Date":"1996:Q3",
+    "group":"Top 1%",
+    "group_share":27.0285384833,
+    "average_share":85.0193618068
+  },
+  {
+    "Date":"1996:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.3697410258,
+    "average_share":0.2111123539
+  },
+  {
+    "Date":"1996:Q4",
+    "group":"Middle 40%",
+    "group_share":35.0011556408,
+    "average_share":2.7410030553
+  },
+  {
+    "Date":"1996:Q4",
+    "group":"Next 9%",
+    "group_share":34.4788342107,
+    "average_share":12.0004405802
+  },
+  {
+    "Date":"1996:Q4",
+    "group":"Top 1%",
+    "group_share":27.1502691227,
+    "average_share":85.0474440106
+  },
+  {
+    "Date":"1997:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.3938705783,
+    "average_share":0.2143650876
+  },
+  {
+    "Date":"1997:Q1",
+    "group":"Middle 40%",
+    "group_share":35.0568023658,
+    "average_share":2.7678407064
+  },
+  {
+    "Date":"1997:Q1",
+    "group":"Next 9%",
+    "group_share":34.682881392,
+    "average_share":12.1703045029
+  },
+  {
+    "Date":"1997:Q1",
+    "group":"Top 1%",
+    "group_share":26.8664456639,
+    "average_share":84.8474897031
+  },
+  {
+    "Date":"1997:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.3635540273,
+    "average_share":0.2104056301
+  },
+  {
+    "Date":"1997:Q2",
+    "group":"Middle 40%",
+    "group_share":34.6610398709,
+    "average_share":2.7102574669
+  },
+  {
+    "Date":"1997:Q2",
+    "group":"Next 9%",
+    "group_share":34.8042506562,
+    "average_share":12.0953581146
+  },
+  {
+    "Date":"1997:Q2",
+    "group":"Top 1%",
+    "group_share":27.1711554456,
+    "average_share":84.9839787885
+  },
+  {
+    "Date":"1997:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.3557258937,
+    "average_share":0.2091697228
+  },
+  {
+    "Date":"1997:Q3",
+    "group":"Middle 40%",
+    "group_share":34.4534321477,
+    "average_share":2.6844470759
+  },
+  {
+    "Date":"1997:Q3",
+    "group":"Next 9%",
+    "group_share":34.9122813664,
+    "average_share":12.0897707471
+  },
+  {
+    "Date":"1997:Q3",
+    "group":"Top 1%",
+    "group_share":27.2785605921,
+    "average_share":85.0166124543
+  },
+  {
+    "Date":"1997:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.271057293,
+    "average_share":0.2029544242
+  },
+  {
+    "Date":"1997:Q4",
+    "group":"Middle 40%",
+    "group_share":34.2625827958,
+    "average_share":2.6572993601
+  },
+  {
+    "Date":"1997:Q4",
+    "group":"Next 9%",
+    "group_share":35.0481860801,
+    "average_share":12.0810147
+  },
+  {
+    "Date":"1997:Q4",
+    "group":"Top 1%",
+    "group_share":27.418173831,
+    "average_share":85.0587315157
+  },
+  {
+    "Date":"1998:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.2946368813,
+    "average_share":0.202488503
+  },
+  {
+    "Date":"1998:Q1",
+    "group":"Middle 40%",
+    "group_share":33.8333116497,
+    "average_share":2.5992457108
+  },
+  {
+    "Date":"1998:Q1",
+    "group":"Next 9%",
+    "group_share":35.1475941593,
+    "average_share":12.0009578869
+  },
+  {
+    "Date":"1998:Q1",
+    "group":"Top 1%",
+    "group_share":27.7244573097,
+    "average_share":85.1973078993
+  },
+  {
+    "Date":"1998:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.2201492646,
+    "average_share":0.1975954494
+  },
+  {
+    "Date":"1998:Q2",
+    "group":"Middle 40%",
+    "group_share":33.7916700266,
+    "average_share":2.5919140988
+  },
+  {
+    "Date":"1998:Q2",
+    "group":"Next 9%",
+    "group_share":35.2170235588,
+    "average_share":12.0055228351
+  },
+  {
+    "Date":"1998:Q2",
+    "group":"Top 1%",
+    "group_share":27.77115715,
+    "average_share":85.2049676167
+  },
+  {
+    "Date":"1998:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.456910917,
+    "average_share":0.2165902167
+  },
+  {
+    "Date":"1998:Q3",
+    "group":"Middle 40%",
+    "group_share":34.3333900274,
+    "average_share":2.6889166968
+  },
+  {
+    "Date":"1998:Q3",
+    "group":"Next 9%",
+    "group_share":35.1179570617,
+    "average_share":12.2238323849
+  },
+  {
+    "Date":"1998:Q3",
+    "group":"Top 1%",
+    "group_share":27.0917419938,
+    "average_share":84.8706607016
+  },
+  {
+    "Date":"1998:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.2461695582,
+    "average_share":0.1996025627
+  },
+  {
+    "Date":"1998:Q4",
+    "group":"Middle 40%",
+    "group_share":33.5846281376,
+    "average_share":2.5813415339
+  },
+  {
+    "Date":"1998:Q4",
+    "group":"Next 9%",
+    "group_share":35.4908361802,
+    "average_share":12.1237965216
+  },
+  {
+    "Date":"1998:Q4",
+    "group":"Top 1%",
+    "group_share":27.678366124,
+    "average_share":85.0952593818
+  },
+  {
+    "Date":"1999:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.3327422458,
+    "average_share":0.2067431363
+  },
+  {
+    "Date":"1999:Q1",
+    "group":"Middle 40%",
+    "group_share":33.721554888,
+    "average_share":2.6148511892
+  },
+  {
+    "Date":"1999:Q1",
+    "group":"Next 9%",
+    "group_share":35.5668544036,
+    "average_share":12.2575119608
+  },
+  {
+    "Date":"1999:Q1",
+    "group":"Top 1%",
+    "group_share":27.3788484626,
+    "average_share":84.9208937136
+  },
+  {
+    "Date":"1999:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.1917151042,
+    "average_share":0.1967747596
+  },
+  {
+    "Date":"1999:Q2",
+    "group":"Middle 40%",
+    "group_share":33.5040735347,
+    "average_share":2.5819801424
+  },
+  {
+    "Date":"1999:Q2",
+    "group":"Next 9%",
+    "group_share":35.7360275193,
+    "average_share":12.2399329977
+  },
+  {
+    "Date":"1999:Q2",
+    "group":"Top 1%",
+    "group_share":27.5681838418,
+    "average_share":84.9813121002
+  },
+  {
+    "Date":"1999:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.2362535935,
+    "average_share":0.2014532382
+  },
+  {
+    "Date":"1999:Q3",
+    "group":"Middle 40%",
+    "group_share":33.7879612917,
+    "average_share":2.6290794345
+  },
+  {
+    "Date":"1999:Q3",
+    "group":"Next 9%",
+    "group_share":35.725645478,
+    "average_share":12.354901466
+  },
+  {
+    "Date":"1999:Q3",
+    "group":"Top 1%",
+    "group_share":27.2501396368,
+    "average_share":84.8145658613
+  },
+  {
+    "Date":"1999:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.1799519349,
+    "average_share":0.1936804525
+  },
+  {
+    "Date":"1999:Q4",
+    "group":"Middle 40%",
+    "group_share":32.9486987069,
+    "average_share":2.5084965925
+  },
+  {
+    "Date":"1999:Q4",
+    "group":"Next 9%",
+    "group_share":35.9117645974,
+    "average_share":12.1514883787
+  },
+  {
+    "Date":"1999:Q4",
+    "group":"Top 1%",
+    "group_share":27.9595847607,
+    "average_share":85.1463345764
+  },
+  {
+    "Date":"2000:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.20332503,
+    "average_share":0.1958710039
+  },
+  {
+    "Date":"2000:Q1",
+    "group":"Middle 40%",
+    "group_share":33.0659639129,
+    "average_share":2.5273206302
+  },
+  {
+    "Date":"2000:Q1",
+    "group":"Next 9%",
+    "group_share":35.9020233688,
+    "average_share":12.1959479493
+  },
+  {
+    "Date":"2000:Q1",
+    "group":"Top 1%",
+    "group_share":27.8286876883,
+    "average_share":85.0808604166
+  },
+  {
+    "Date":"2000:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.2113134747,
+    "average_share":0.198892103
+  },
+  {
+    "Date":"2000:Q2",
+    "group":"Middle 40%",
+    "group_share":33.4651311154,
+    "average_share":2.5908208425
+  },
+  {
+    "Date":"2000:Q2",
+    "group":"Next 9%",
+    "group_share":35.923943337,
+    "average_share":12.3607930657
+  },
+  {
+    "Date":"2000:Q2",
+    "group":"Top 1%",
+    "group_share":27.3996120729,
+    "average_share":84.8494939888
+  },
+  {
+    "Date":"2000:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.235390615,
+    "average_share":0.2014341924
+  },
+  {
+    "Date":"2000:Q3",
+    "group":"Middle 40%",
+    "group_share":33.6402388531,
+    "average_share":2.6180356374
+  },
+  {
+    "Date":"2000:Q3",
+    "group":"Next 9%",
+    "group_share":35.8948517779,
+    "average_share":12.4155547518
+  },
+  {
+    "Date":"2000:Q3",
+    "group":"Top 1%",
+    "group_share":27.229518754,
+    "average_share":84.7649754184
+  },
+  {
+    "Date":"2000:Q4",
+    "group":"Bottom 50%",
+    "group_share":3.1539422433,
+    "average_share":0.1995082749
+  },
+  {
+    "Date":"2000:Q4",
+    "group":"Middle 40%",
+    "group_share":34.2604412837,
+    "average_share":2.7090070977
+  },
+  {
+    "Date":"2000:Q4",
+    "group":"Next 9%",
+    "group_share":35.8740553167,
+    "average_share":12.6070984929
+  },
+  {
+    "Date":"2000:Q4",
+    "group":"Top 1%",
+    "group_share":26.7115611563,
+    "average_share":84.4843861344
+  },
+  {
+    "Date":"2001:Q1",
+    "group":"Bottom 50%",
+    "group_share":3.1722758154,
+    "average_share":0.2051776443
+  },
+  {
+    "Date":"2001:Q1",
+    "group":"Middle 40%",
+    "group_share":35.0723574914,
+    "average_share":2.8355288559
+  },
+  {
+    "Date":"2001:Q1",
+    "group":"Next 9%",
+    "group_share":35.7450577895,
+    "average_share":12.8440680375
+  },
+  {
+    "Date":"2001:Q1",
+    "group":"Top 1%",
+    "group_share":26.0103089037,
+    "average_share":84.1152254623
+  },
+  {
+    "Date":"2001:Q2",
+    "group":"Bottom 50%",
+    "group_share":3.0703296206,
+    "average_share":0.1979701445
+  },
+  {
+    "Date":"2001:Q2",
+    "group":"Middle 40%",
+    "group_share":34.9559750815,
+    "average_share":2.8173845704
+  },
+  {
+    "Date":"2001:Q2",
+    "group":"Next 9%",
+    "group_share":35.877255396,
+    "average_share":12.8517244327
+  },
+  {
+    "Date":"2001:Q2",
+    "group":"Top 1%",
+    "group_share":26.0964399019,
+    "average_share":84.1329208524
+  },
+  {
+    "Date":"2001:Q3",
+    "group":"Bottom 50%",
+    "group_share":3.1348341035,
+    "average_share":0.206113881
+  },
+  {
+    "Date":"2001:Q3",
+    "group":"Middle 40%",
+    "group_share":35.6401077975,
+    "average_share":2.9291505929
+  },
+  {
+    "Date":"2001:Q3",
+    "group":"Next 9%",
+    "group_share":35.7303272295,
+    "average_share":13.0514019998
+  },
+  {
+    "Date":"2001:Q3",
+    "group":"Top 1%",
+    "group_share":25.4947308695,
+    "average_share":83.8133335262
+  },
+  {
+    "Date":"2001:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.9486150214,
+    "average_share":0.1922713469
+  },
+  {
+    "Date":"2001:Q4",
+    "group":"Middle 40%",
+    "group_share":35.3284664836,
+    "average_share":2.879594227
+  },
+  {
+    "Date":"2001:Q4",
+    "group":"Next 9%",
+    "group_share":35.9929231423,
+    "average_share":13.0389046326
+  },
+  {
+    "Date":"2001:Q4",
+    "group":"Top 1%",
+    "group_share":25.7299953527,
+    "average_share":83.8892297935
+  },
+  {
+    "Date":"2002:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.9398733692,
+    "average_share":0.1922765763
+  },
+  {
+    "Date":"2002:Q1",
+    "group":"Middle 40%",
+    "group_share":35.3632872534,
+    "average_share":2.8910819221
+  },
+  {
+    "Date":"2002:Q1",
+    "group":"Next 9%",
+    "group_share":36.0675991211,
+    "average_share":13.1051647554
+  },
+  {
+    "Date":"2002:Q1",
+    "group":"Top 1%",
+    "group_share":25.6292402563,
+    "average_share":83.8114767462
+  },
+  {
+    "Date":"2002:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.9022138836,
+    "average_share":0.1912618818
+  },
+  {
+    "Date":"2002:Q2",
+    "group":"Middle 40%",
+    "group_share":35.5619695269,
+    "average_share":2.9295089391
+  },
+  {
+    "Date":"2002:Q2",
+    "group":"Next 9%",
+    "group_share":36.1517022354,
+    "average_share":13.235954185
+  },
+  {
+    "Date":"2002:Q2",
+    "group":"Top 1%",
+    "group_share":25.3841143542,
+    "average_share":83.6432749941
+  },
+  {
+    "Date":"2002:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.9565786633,
+    "average_share":0.1989304624
+  },
+  {
+    "Date":"2002:Q3",
+    "group":"Middle 40%",
+    "group_share":36.1455471311,
+    "average_share":3.0400216031
+  },
+  {
+    "Date":"2002:Q3",
+    "group":"Next 9%",
+    "group_share":36.1528865627,
+    "average_share":13.5139506046
+  },
+  {
+    "Date":"2002:Q3",
+    "group":"Top 1%",
+    "group_share":24.7449876428,
+    "average_share":83.2470973299
+  },
+  {
+    "Date":"2002:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.913951441,
+    "average_share":0.1955979995
+  },
+  {
+    "Date":"2002:Q4",
+    "group":"Middle 40%",
+    "group_share":36.0584296378,
+    "average_share":3.0255122837
+  },
+  {
+    "Date":"2002:Q4",
+    "group":"Next 9%",
+    "group_share":36.2160556357,
+    "average_share":13.505502325
+  },
+  {
+    "Date":"2002:Q4",
+    "group":"Top 1%",
+    "group_share":24.8115632856,
+    "average_share":83.2733873918
+  },
+  {
+    "Date":"2003:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.8078622739,
+    "average_share":0.189450793
+  },
+  {
+    "Date":"2003:Q1",
+    "group":"Middle 40%",
+    "group_share":36.2007489797,
+    "average_share":3.0531503742
+  },
+  {
+    "Date":"2003:Q1",
+    "group":"Next 9%",
+    "group_share":36.3492419496,
+    "average_share":13.6252186044
+  },
+  {
+    "Date":"2003:Q1",
+    "group":"Top 1%",
+    "group_share":24.6421467969,
+    "average_share":83.1321802283
+  },
+  {
+    "Date":"2003:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.6471081822,
+    "average_share":0.174833662
+  },
+  {
+    "Date":"2003:Q2",
+    "group":"Middle 40%",
+    "group_share":35.5903125537,
+    "average_share":2.93829353
+  },
+  {
+    "Date":"2003:Q2",
+    "group":"Next 9%",
+    "group_share":36.4768106654,
+    "average_share":13.3843633386
+  },
+  {
+    "Date":"2003:Q2",
+    "group":"Top 1%",
+    "group_share":25.2857685988,
+    "average_share":83.5025094693
+  },
+  {
+    "Date":"2003:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.6558453551,
+    "average_share":0.1742972094
+  },
+  {
+    "Date":"2003:Q3",
+    "group":"Middle 40%",
+    "group_share":35.311311852,
+    "average_share":2.8967533373
+  },
+  {
+    "Date":"2003:Q3",
+    "group":"Next 9%",
+    "group_share":36.5555684,
+    "average_share":13.3281136278
+  },
+  {
+    "Date":"2003:Q3",
+    "group":"Top 1%",
+    "group_share":25.4772743929,
+    "average_share":83.6008358255
+  },
+  {
+    "Date":"2003:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.5738925847,
+    "average_share":0.1666694373
+  },
+  {
+    "Date":"2003:Q4",
+    "group":"Middle 40%",
+    "group_share":34.8678941973,
+    "average_share":2.8222876995
+  },
+  {
+    "Date":"2003:Q4",
+    "group":"Next 9%",
+    "group_share":36.6695897083,
+    "average_share":13.1916492695
+  },
+  {
+    "Date":"2003:Q4",
+    "group":"Top 1%",
+    "group_share":25.8886235096,
+    "average_share":83.8193935937
+  },
+  {
+    "Date":"2004:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.5061974229,
+    "average_share":0.1589125652
+  },
+  {
+    "Date":"2004:Q1",
+    "group":"Middle 40%",
+    "group_share":34.3822153164,
+    "average_share":2.7251275102
+  },
+  {
+    "Date":"2004:Q1",
+    "group":"Next 9%",
+    "group_share":36.539353932,
+    "average_share":12.8715639356
+  },
+  {
+    "Date":"2004:Q1",
+    "group":"Top 1%",
+    "group_share":26.5722333287,
+    "average_share":84.2443959889
+  },
+  {
+    "Date":"2004:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.5609529093,
+    "average_share":0.1624547487
+  },
+  {
+    "Date":"2004:Q2",
+    "group":"Middle 40%",
+    "group_share":34.3579451705,
+    "average_share":2.7243820691
+  },
+  {
+    "Date":"2004:Q2",
+    "group":"Next 9%",
+    "group_share":36.520953236,
+    "average_share":12.8706481327
+  },
+  {
+    "Date":"2004:Q2",
+    "group":"Top 1%",
+    "group_share":26.5601486842,
+    "average_share":84.2425150495
+  },
+  {
+    "Date":"2004:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.4803068986,
+    "average_share":0.1562767924
+  },
+  {
+    "Date":"2004:Q3",
+    "group":"Middle 40%",
+    "group_share":34.1889910707,
+    "average_share":2.692683849
+  },
+  {
+    "Date":"2004:Q3",
+    "group":"Next 9%",
+    "group_share":36.5541160244,
+    "average_share":12.7953699909
+  },
+  {
+    "Date":"2004:Q3",
+    "group":"Top 1%",
+    "group_share":26.7765860063,
+    "average_share":84.3556693678
+  },
+  {
+    "Date":"2004:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.4626221229,
+    "average_share":0.1537816068
+  },
+  {
+    "Date":"2004:Q4",
+    "group":"Middle 40%",
+    "group_share":33.8942425263,
+    "average_share":2.6457119767
+  },
+  {
+    "Date":"2004:Q4",
+    "group":"Next 9%",
+    "group_share":36.5762462825,
+    "average_share":12.6891708694
+  },
+  {
+    "Date":"2004:Q4",
+    "group":"Top 1%",
+    "group_share":27.0668890683,
+    "average_share":84.5113355471
+  },
+  {
+    "Date":"2005:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.4652151081,
+    "average_share":0.1545468356
+  },
+  {
+    "Date":"2005:Q1",
+    "group":"Middle 40%",
+    "group_share":33.8926165417,
+    "average_share":2.6559531353
+  },
+  {
+    "Date":"2005:Q1",
+    "group":"Next 9%",
+    "group_share":36.7158255763,
+    "average_share":12.7875130347
+  },
+  {
+    "Date":"2005:Q1",
+    "group":"Top 1%",
+    "group_share":26.926342774,
+    "average_share":84.4019869944
+  },
+  {
+    "Date":"2005:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.428331893,
+    "average_share":0.1512395239
+  },
+  {
+    "Date":"2005:Q2",
+    "group":"Middle 40%",
+    "group_share":33.568323255,
+    "average_share":2.6133460393
+  },
+  {
+    "Date":"2005:Q2",
+    "group":"Next 9%",
+    "group_share":36.8760617626,
+    "average_share":12.7593716149
+  },
+  {
+    "Date":"2005:Q2",
+    "group":"Top 1%",
+    "group_share":27.1272830894,
+    "average_share":84.4760428219
+  },
+  {
+    "Date":"2005:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.4842371865,
+    "average_share":0.1543510217
+  },
+  {
+    "Date":"2005:Q3",
+    "group":"Middle 40%",
+    "group_share":33.3481431432,
+    "average_share":2.5899901967
+  },
+  {
+    "Date":"2005:Q3",
+    "group":"Next 9%",
+    "group_share":36.9692536447,
+    "average_share":12.7609976308
+  },
+  {
+    "Date":"2005:Q3",
+    "group":"Top 1%",
+    "group_share":27.1983660255,
+    "average_share":84.4946611508
+  },
+  {
+    "Date":"2005:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.5320730546,
+    "average_share":0.1574454967
+  },
+  {
+    "Date":"2005:Q4",
+    "group":"Middle 40%",
+    "group_share":33.2987272488,
+    "average_share":2.5881632049
+  },
+  {
+    "Date":"2005:Q4",
+    "group":"Next 9%",
+    "group_share":36.9988538716,
+    "average_share":12.781145457
+  },
+  {
+    "Date":"2005:Q4",
+    "group":"Top 1%",
+    "group_share":27.1703458249,
+    "average_share":84.4732458415
+  },
+  {
+    "Date":"2006:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.4061831974,
+    "average_share":0.1465626233
+  },
+  {
+    "Date":"2006:Q1",
+    "group":"Middle 40%",
+    "group_share":32.5776590006,
+    "average_share":2.4804154396
+  },
+  {
+    "Date":"2006:Q1",
+    "group":"Next 9%",
+    "group_share":37.1743214078,
+    "average_share":12.5795493813
+  },
+  {
+    "Date":"2006:Q1",
+    "group":"Top 1%",
+    "group_share":27.8418363941,
+    "average_share":84.7934725558
+  },
+  {
+    "Date":"2006:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.412849682,
+    "average_share":0.1474342801
+  },
+  {
+    "Date":"2006:Q2",
+    "group":"Middle 40%",
+    "group_share":32.5919951131,
+    "average_share":2.4893683657
+  },
+  {
+    "Date":"2006:Q2",
+    "group":"Next 9%",
+    "group_share":37.267900367,
+    "average_share":12.6511681313
+  },
+  {
+    "Date":"2006:Q2",
+    "group":"Top 1%",
+    "group_share":27.727254838,
+    "average_share":84.7120292229
+  },
+  {
+    "Date":"2006:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.3677245331,
+    "average_share":0.144090308
+  },
+  {
+    "Date":"2006:Q3",
+    "group":"Middle 40%",
+    "group_share":32.3964926145,
+    "average_share":2.4644022851
+  },
+  {
+    "Date":"2006:Q3",
+    "group":"Next 9%",
+    "group_share":37.3821719413,
+    "average_share":12.6385025756
+  },
+  {
+    "Date":"2006:Q3",
+    "group":"Top 1%",
+    "group_share":27.8536109111,
+    "average_share":84.7530048313
+  },
+  {
+    "Date":"2006:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.2860849486,
+    "average_share":0.1379037621
+  },
+  {
+    "Date":"2006:Q4",
+    "group":"Middle 40%",
+    "group_share":32.0577489751,
+    "average_share":2.417279042
+  },
+  {
+    "Date":"2006:Q4",
+    "group":"Next 9%",
+    "group_share":37.5171122458,
+    "average_share":12.5730501359
+  },
+  {
+    "Date":"2006:Q4",
+    "group":"Top 1%",
+    "group_share":28.1390538304,
+    "average_share":84.8717670599
+  },
+  {
+    "Date":"2007:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.1759450636,
+    "average_share":0.1298590879
+  },
+  {
+    "Date":"2007:Q1",
+    "group":"Middle 40%",
+    "group_share":31.6672288123,
+    "average_share":2.3623513742
+  },
+  {
+    "Date":"2007:Q1",
+    "group":"Next 9%",
+    "group_share":37.6645752305,
+    "average_share":12.4877728512
+  },
+  {
+    "Date":"2007:Q1",
+    "group":"Top 1%",
+    "group_share":28.4922508935,
+    "average_share":85.0200166867
+  },
+  {
+    "Date":"2007:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.0990308514,
+    "average_share":0.124426997
+  },
+  {
+    "Date":"2007:Q2",
+    "group":"Middle 40%",
+    "group_share":31.3452892845,
+    "average_share":2.3226196356
+  },
+  {
+    "Date":"2007:Q2",
+    "group":"Next 9%",
+    "group_share":37.8474052569,
+    "average_share":12.4640563384
+  },
+  {
+    "Date":"2007:Q2",
+    "group":"Top 1%",
+    "group_share":28.7082746071,
+    "average_share":85.088897029
+  },
+  {
+    "Date":"2007:Q3",
+    "group":"Bottom 50%",
+    "group_share":1.9988098382,
+    "average_share":0.1175620919
+  },
+  {
+    "Date":"2007:Q3",
+    "group":"Middle 40%",
+    "group_share":31.0605447704,
+    "average_share":2.2835730479
+  },
+  {
+    "Date":"2007:Q3",
+    "group":"Next 9%",
+    "group_share":37.9719105743,
+    "average_share":12.4075424955
+  },
+  {
+    "Date":"2007:Q3",
+    "group":"Top 1%",
+    "group_share":28.968734817,
+    "average_share":85.1913223647
+  },
+  {
+    "Date":"2007:Q4",
+    "group":"Bottom 50%",
+    "group_share":1.7016984275,
+    "average_share":0.09999043
+  },
+  {
+    "Date":"2007:Q4",
+    "group":"Middle 40%",
+    "group_share":31.2178567927,
+    "average_share":2.2929201755
+  },
+  {
+    "Date":"2007:Q4",
+    "group":"Next 9%",
+    "group_share":38.0899116779,
+    "average_share":12.4340697483
+  },
+  {
+    "Date":"2007:Q4",
+    "group":"Top 1%",
+    "group_share":28.9905331019,
+    "average_share":85.1730196462
+  },
+  {
+    "Date":"2008:Q1",
+    "group":"Bottom 50%",
+    "group_share":1.4951124131,
+    "average_share":0.0880909086
+  },
+  {
+    "Date":"2008:Q1",
+    "group":"Middle 40%",
+    "group_share":31.4436977167,
+    "average_share":2.3157990303
+  },
+  {
+    "Date":"2008:Q1",
+    "group":"Next 9%",
+    "group_share":38.1739766601,
+    "average_share":12.4954568962
+  },
+  {
+    "Date":"2008:Q1",
+    "group":"Top 1%",
+    "group_share":28.8872132101,
+    "average_share":85.1006531649
+  },
+  {
+    "Date":"2008:Q2",
+    "group":"Bottom 50%",
+    "group_share":1.5018095729,
+    "average_share":0.0886660139
+  },
+  {
+    "Date":"2008:Q2",
+    "group":"Middle 40%",
+    "group_share":31.4145766563,
+    "average_share":2.3183742302
+  },
+  {
+    "Date":"2008:Q2",
+    "group":"Next 9%",
+    "group_share":38.2762812133,
+    "average_share":12.5545036641
+  },
+  {
+    "Date":"2008:Q2",
+    "group":"Top 1%",
+    "group_share":28.8073325575,
+    "average_share":85.0384560918
+  },
+  {
+    "Date":"2008:Q3",
+    "group":"Bottom 50%",
+    "group_share":1.2243070173,
+    "average_share":0.0728917598
+  },
+  {
+    "Date":"2008:Q3",
+    "group":"Middle 40%",
+    "group_share":31.8055374745,
+    "average_share":2.367014121
+  },
+  {
+    "Date":"2008:Q3",
+    "group":"Next 9%",
+    "group_share":38.4719772511,
+    "average_share":12.7250676243
+  },
+  {
+    "Date":"2008:Q3",
+    "group":"Top 1%",
+    "group_share":28.498178257,
+    "average_share":84.8350264948
+  },
+  {
+    "Date":"2008:Q4",
+    "group":"Bottom 50%",
+    "group_share":1.0137085288,
+    "average_share":0.0619139044
+  },
+  {
+    "Date":"2008:Q4",
+    "group":"Middle 40%",
+    "group_share":32.5599924091,
+    "average_share":2.4858184099
+  },
+  {
+    "Date":"2008:Q4",
+    "group":"Next 9%",
+    "group_share":38.8291791705,
+    "average_share":13.175308617
+  },
+  {
+    "Date":"2008:Q4",
+    "group":"Top 1%",
+    "group_share":27.5971198917,
+    "average_share":84.2769590686
+  },
+  {
+    "Date":"2009:Q1",
+    "group":"Bottom 50%",
+    "group_share":0.7517228805,
+    "average_share":0.0463738203
+  },
+  {
+    "Date":"2009:Q1",
+    "group":"Middle 40%",
+    "group_share":32.9285627378,
+    "average_share":2.5392057526
+  },
+  {
+    "Date":"2009:Q1",
+    "group":"Next 9%",
+    "group_share":39.0800503921,
+    "average_share":13.3936120455
+  },
+  {
+    "Date":"2009:Q1",
+    "group":"Top 1%",
+    "group_share":27.2396639896,
+    "average_share":84.0208083816
+  },
+  {
+    "Date":"2009:Q2",
+    "group":"Bottom 50%",
+    "group_share":0.7530528925,
+    "average_share":0.0462270893
+  },
+  {
+    "Date":"2009:Q2",
+    "group":"Middle 40%",
+    "group_share":32.5428302941,
+    "average_share":2.4971026882
+  },
+  {
+    "Date":"2009:Q2",
+    "group":"Next 9%",
+    "group_share":39.3211798697,
+    "average_share":13.4098865426
+  },
+  {
+    "Date":"2009:Q2",
+    "group":"Top 1%",
+    "group_share":27.3829369437,
+    "average_share":84.04678368
+  },
+  {
+    "Date":"2009:Q3",
+    "group":"Bottom 50%",
+    "group_share":0.6642341839,
+    "average_share":0.0400682538
+  },
+  {
+    "Date":"2009:Q3",
+    "group":"Middle 40%",
+    "group_share":31.9068082198,
+    "average_share":2.4058722833
+  },
+  {
+    "Date":"2009:Q3",
+    "group":"Next 9%",
+    "group_share":39.4703745755,
+    "average_share":13.2275050722
+  },
+  {
+    "Date":"2009:Q3",
+    "group":"Top 1%",
+    "group_share":27.9585830207,
+    "average_share":84.3265543907
+  },
+  {
+    "Date":"2009:Q4",
+    "group":"Bottom 50%",
+    "group_share":0.5755651336,
+    "average_share":0.0347259199
+  },
+  {
+    "Date":"2009:Q4",
+    "group":"Middle 40%",
+    "group_share":31.833349381,
+    "average_share":2.4007759393
+  },
+  {
+    "Date":"2009:Q4",
+    "group":"Next 9%",
+    "group_share":39.6555850462,
+    "average_share":13.2920246346
+  },
+  {
+    "Date":"2009:Q4",
+    "group":"Top 1%",
+    "group_share":27.9355004393,
+    "average_share":84.2724735062
+  },
+  {
+    "Date":"2010:Q1",
+    "group":"Bottom 50%",
+    "group_share":0.5482797433,
+    "average_share":0.0328653844
+  },
+  {
+    "Date":"2010:Q1",
+    "group":"Middle 40%",
+    "group_share":31.5866542486,
+    "average_share":2.3667378419
+  },
+  {
+    "Date":"2010:Q1",
+    "group":"Next 9%",
+    "group_share":39.7130819851,
+    "average_share":13.2250585206
+  },
+  {
+    "Date":"2010:Q1",
+    "group":"Top 1%",
+    "group_share":28.151984023,
+    "average_share":84.3753382531
+  },
+  {
+    "Date":"2010:Q2",
+    "group":"Bottom 50%",
+    "group_share":0.5223826127,
+    "average_share":0.0314085687
+  },
+  {
+    "Date":"2010:Q2",
+    "group":"Middle 40%",
+    "group_share":31.5624940837,
+    "average_share":2.3721424165
+  },
+  {
+    "Date":"2010:Q2",
+    "group":"Next 9%",
+    "group_share":39.8822992557,
+    "average_share":13.3219290074
+  },
+  {
+    "Date":"2010:Q2",
+    "group":"Top 1%",
+    "group_share":28.0328240478,
+    "average_share":84.2745200074
+  },
+  {
+    "Date":"2010:Q3",
+    "group":"Bottom 50%",
+    "group_share":0.5448130908,
+    "average_share":0.0323752637
+  },
+  {
+    "Date":"2010:Q3",
+    "group":"Middle 40%",
+    "group_share":31.0187808319,
+    "average_share":2.3040957206
+  },
+  {
+    "Date":"2010:Q3",
+    "group":"Next 9%",
+    "group_share":40.0124686868,
+    "average_share":13.2095682249
+  },
+  {
+    "Date":"2010:Q3",
+    "group":"Top 1%",
+    "group_share":28.4239373905,
+    "average_share":84.4539607908
+  },
+  {
+    "Date":"2010:Q4",
+    "group":"Bottom 50%",
+    "group_share":0.3992566165,
+    "average_share":0.023455774
+  },
+  {
+    "Date":"2010:Q4",
+    "group":"Middle 40%",
+    "group_share":30.7487357243,
+    "average_share":2.2580571146
+  },
+  {
+    "Date":"2010:Q4",
+    "group":"Next 9%",
+    "group_share":40.0335260329,
+    "average_share":13.0661904415
+  },
+  {
+    "Date":"2010:Q4",
+    "group":"Top 1%",
+    "group_share":28.8184816264,
+    "average_share":84.65229667
+  },
+  {
+    "Date":"2011:Q1",
+    "group":"Bottom 50%",
+    "group_share":0.4052106304,
+    "average_share":0.0235999139
+  },
+  {
+    "Date":"2011:Q1",
+    "group":"Middle 40%",
+    "group_share":30.5107450408,
+    "average_share":2.2212242949
+  },
+  {
+    "Date":"2011:Q1",
+    "group":"Next 9%",
+    "group_share":39.9542715235,
+    "average_share":12.9276712877
+  },
+  {
+    "Date":"2011:Q1",
+    "group":"Top 1%",
+    "group_share":29.1297728053,
+    "average_share":84.8275045035
+  },
+  {
+    "Date":"2011:Q2",
+    "group":"Bottom 50%",
+    "group_share":0.4383311002,
+    "average_share":0.0254533776
+  },
+  {
+    "Date":"2011:Q2",
+    "group":"Middle 40%",
+    "group_share":30.4525524424,
+    "average_share":2.2104304116
+  },
+  {
+    "Date":"2011:Q2",
+    "group":"Next 9%",
+    "group_share":39.8669804229,
+    "average_share":12.8612734499
+  },
+  {
+    "Date":"2011:Q2",
+    "group":"Top 1%",
+    "group_share":29.2421360344,
+    "average_share":84.9028427608
+  },
+  {
+    "Date":"2011:Q3",
+    "group":"Bottom 50%",
+    "group_share":0.4687235647,
+    "average_share":0.0275523418
+  },
+  {
+    "Date":"2011:Q3",
+    "group":"Middle 40%",
+    "group_share":30.9751358,
+    "average_share":2.2759617678
+  },
+  {
+    "Date":"2011:Q3",
+    "group":"Next 9%",
+    "group_share":39.7301249783,
+    "average_share":12.9744559659
+  },
+  {
+    "Date":"2011:Q3",
+    "group":"Top 1%",
+    "group_share":28.8260156569,
+    "average_share":84.7220299244
+  },
+  {
+    "Date":"2011:Q4",
+    "group":"Bottom 50%",
+    "group_share":0.4293011554,
+    "average_share":0.0250600905
+  },
+  {
+    "Date":"2011:Q4",
+    "group":"Middle 40%",
+    "group_share":30.7967964012,
+    "average_share":2.2471710536
+  },
+  {
+    "Date":"2011:Q4",
+    "group":"Next 9%",
+    "group_share":39.7020016086,
+    "average_share":12.8753924232
+  },
+  {
+    "Date":"2011:Q4",
+    "group":"Top 1%",
+    "group_share":29.0719008348,
+    "average_share":84.8523764328
+  },
+  {
+    "Date":"2012:Q1",
+    "group":"Bottom 50%",
+    "group_share":0.4496128703,
+    "average_share":0.0259353148
+  },
+  {
+    "Date":"2012:Q1",
+    "group":"Middle 40%",
+    "group_share":30.4156027313,
+    "average_share":2.1931040137
+  },
+  {
+    "Date":"2012:Q1",
+    "group":"Next 9%",
+    "group_share":39.6363391659,
+    "average_share":12.7020500748
+  },
+  {
+    "Date":"2012:Q1",
+    "group":"Top 1%",
+    "group_share":29.4984452326,
+    "average_share":85.0789105966
+  },
+  {
+    "Date":"2012:Q2",
+    "group":"Bottom 50%",
+    "group_share":0.5653701971,
+    "average_share":0.0326485853
+  },
+  {
+    "Date":"2012:Q2",
+    "group":"Middle 40%",
+    "group_share":30.4442494009,
+    "average_share":2.1975903573
+  },
+  {
+    "Date":"2012:Q2",
+    "group":"Next 9%",
+    "group_share":39.5202623581,
+    "average_share":12.6788180849
+  },
+  {
+    "Date":"2012:Q2",
+    "group":"Top 1%",
+    "group_share":29.4701180438,
+    "average_share":85.0909429725
+  },
+  {
+    "Date":"2012:Q3",
+    "group":"Bottom 50%",
+    "group_share":0.5978359195,
+    "average_share":0.034287968
+  },
+  {
+    "Date":"2012:Q3",
+    "group":"Middle 40%",
+    "group_share":30.291946973,
+    "average_share":2.1716855649
+  },
+  {
+    "Date":"2012:Q3",
+    "group":"Next 9%",
+    "group_share":39.3840031199,
+    "average_share":12.5489415299
+  },
+  {
+    "Date":"2012:Q3",
+    "group":"Top 1%",
+    "group_share":29.7262139876,
+    "average_share":85.2450849372
+  },
+  {
+    "Date":"2012:Q4",
+    "group":"Bottom 50%",
+    "group_share":0.7299943802,
+    "average_share":0.0423619538
+  },
+  {
+    "Date":"2012:Q4",
+    "group":"Middle 40%",
+    "group_share":30.5018311042,
+    "average_share":2.2125464162
+  },
+  {
+    "Date":"2012:Q4",
+    "group":"Next 9%",
+    "group_share":39.4657845038,
+    "average_share":12.7234445214
+  },
+  {
+    "Date":"2012:Q4",
+    "group":"Top 1%",
+    "group_share":29.3023900119,
+    "average_share":85.0216471086
+  },
+  {
+    "Date":"2013:Q1",
+    "group":"Bottom 50%",
+    "group_share":0.6751675187,
+    "average_share":0.0388798016
+  },
+  {
+    "Date":"2013:Q1",
+    "group":"Middle 40%",
+    "group_share":30.2920058293,
+    "average_share":2.1804721481
+  },
+  {
+    "Date":"2013:Q1",
+    "group":"Next 9%",
+    "group_share":39.4566901371,
+    "average_share":12.6229436951
+  },
+  {
+    "Date":"2013:Q1",
+    "group":"Top 1%",
+    "group_share":29.576136515,
+    "average_share":85.1577043552
+  },
+  {
+    "Date":"2013:Q2",
+    "group":"Bottom 50%",
+    "group_share":0.8029643592,
+    "average_share":0.0464490316
+  },
+  {
+    "Date":"2013:Q2",
+    "group":"Middle 40%",
+    "group_share":30.3443763881,
+    "average_share":2.194161673
+  },
+  {
+    "Date":"2013:Q2",
+    "group":"Next 9%",
+    "group_share":39.4349963598,
+    "average_share":12.6732993996
+  },
+  {
+    "Date":"2013:Q2",
+    "group":"Top 1%",
+    "group_share":29.417662893,
+    "average_share":85.0860898958
+  },
+  {
+    "Date":"2013:Q3",
+    "group":"Bottom 50%",
+    "group_share":0.9140783114,
+    "average_share":0.0527950568
+  },
+  {
+    "Date":"2013:Q3",
+    "group":"Middle 40%",
+    "group_share":30.2818036797,
+    "average_share":2.1862589963
+  },
+  {
+    "Date":"2013:Q3",
+    "group":"Next 9%",
+    "group_share":39.321027388,
+    "average_share":12.6171773769
+  },
+  {
+    "Date":"2013:Q3",
+    "group":"Top 1%",
+    "group_share":29.4830906209,
+    "average_share":85.1437685699
+  },
+  {
+    "Date":"2013:Q4",
+    "group":"Bottom 50%",
+    "group_share":0.9111260077,
+    "average_share":0.0524375133
+  },
+  {
+    "Date":"2013:Q4",
+    "group":"Middle 40%",
+    "group_share":30.1073816921,
+    "average_share":2.165941121
+  },
+  {
+    "Date":"2013:Q4",
+    "group":"Next 9%",
+    "group_share":39.3766603301,
+    "average_share":12.5901243442
+  },
+  {
+    "Date":"2013:Q4",
+    "group":"Top 1%",
+    "group_share":29.6048319701,
+    "average_share":85.1914970215
+  },
+  {
+    "Date":"2014:Q1",
+    "group":"Bottom 50%",
+    "group_share":0.9453547991,
+    "average_share":0.0540112402
+  },
+  {
+    "Date":"2014:Q1",
+    "group":"Middle 40%",
+    "group_share":29.8300462454,
+    "average_share":2.1303612621
+  },
+  {
+    "Date":"2014:Q1",
+    "group":"Next 9%",
+    "group_share":39.3563284475,
+    "average_share":12.4919830985
+  },
+  {
+    "Date":"2014:Q1",
+    "group":"Top 1%",
+    "group_share":29.868270508,
+    "average_share":85.3236443992
+  },
+  {
+    "Date":"2014:Q2",
+    "group":"Bottom 50%",
+    "group_share":1.0442624884,
+    "average_share":0.0592035922
+  },
+  {
+    "Date":"2014:Q2",
+    "group":"Middle 40%",
+    "group_share":29.4869170616,
+    "average_share":2.0896702593
+  },
+  {
+    "Date":"2014:Q2",
+    "group":"Next 9%",
+    "group_share":39.318616191,
+    "average_share":12.384090012
+  },
+  {
+    "Date":"2014:Q2",
+    "group":"Top 1%",
+    "group_share":30.1502042591,
+    "average_share":85.4670361365
+  },
+  {
+    "Date":"2014:Q3",
+    "group":"Bottom 50%",
+    "group_share":1.0588375344,
+    "average_share":0.0600231604
+  },
+  {
+    "Date":"2014:Q3",
+    "group":"Middle 40%",
+    "group_share":29.4601204807,
+    "average_share":2.0875364267
+  },
+  {
+    "Date":"2014:Q3",
+    "group":"Next 9%",
+    "group_share":39.3274754816,
+    "average_share":12.3854871978
+  },
+  {
+    "Date":"2014:Q3",
+    "group":"Top 1%",
+    "group_share":30.1535665033,
+    "average_share":85.4669532151
+  },
+  {
+    "Date":"2014:Q4",
+    "group":"Bottom 50%",
+    "group_share":1.0327042484,
+    "average_share":0.0581632856
+  },
+  {
+    "Date":"2014:Q4",
+    "group":"Middle 40%",
+    "group_share":29.2287514615,
+    "average_share":2.0577530072
+  },
+  {
+    "Date":"2014:Q4",
+    "group":"Next 9%",
+    "group_share":39.3518221687,
+    "average_share":12.3130405441
+  },
+  {
+    "Date":"2014:Q4",
+    "group":"Top 1%",
+    "group_share":30.3867221214,
+    "average_share":85.5710431632
+  },
+  {
+    "Date":"2015:Q1",
+    "group":"Bottom 50%",
+    "group_share":1.0721895884,
+    "average_share":0.0602149145
+  },
+  {
+    "Date":"2015:Q1",
+    "group":"Middle 40%",
+    "group_share":29.1016227835,
+    "average_share":2.0429592707
+  },
+  {
+    "Date":"2015:Q1",
+    "group":"Next 9%",
+    "group_share":39.3334630833,
+    "average_share":12.2721927688
+  },
+  {
+    "Date":"2015:Q1",
+    "group":"Top 1%",
+    "group_share":30.4927245448,
+    "average_share":85.6246330461
+  },
+  {
+    "Date":"2015:Q2",
+    "group":"Bottom 50%",
+    "group_share":1.1014508775,
+    "average_share":0.0617115093
+  },
+  {
+    "Date":"2015:Q2",
+    "group":"Middle 40%",
+    "group_share":28.9625564331,
+    "average_share":2.0283735613
+  },
+  {
+    "Date":"2015:Q2",
+    "group":"Next 9%",
+    "group_share":39.3584764141,
+    "average_share":12.2508665291
+  },
+  {
+    "Date":"2015:Q2",
+    "group":"Top 1%",
+    "group_share":30.5775162753,
+    "average_share":85.6590484003
+  },
+  {
+    "Date":"2015:Q3",
+    "group":"Bottom 50%",
+    "group_share":1.1225071426,
+    "average_share":0.0633393021
+  },
+  {
+    "Date":"2015:Q3",
+    "group":"Middle 40%",
+    "group_share":29.1934419762,
+    "average_share":2.0591096606
+  },
+  {
+    "Date":"2015:Q3",
+    "group":"Next 9%",
+    "group_share":39.366093941,
+    "average_share":12.3405347758
+  },
+  {
+    "Date":"2015:Q3",
+    "group":"Top 1%",
+    "group_share":30.3179569402,
+    "average_share":85.5370162614
+  },
+  {
+    "Date":"2015:Q4",
+    "group":"Bottom 50%",
+    "group_share":1.2040874154,
+    "average_share":0.0678669401
+  },
+  {
+    "Date":"2015:Q4",
+    "group":"Middle 40%",
+    "group_share":29.1245089371,
+    "average_share":2.0519599315
+  },
+  {
+    "Date":"2015:Q4",
+    "group":"Next 9%",
+    "group_share":39.3073076838,
+    "average_share":12.3083842173
+  },
+  {
+    "Date":"2015:Q4",
+    "group":"Top 1%",
+    "group_share":30.3640959637,
+    "average_share":85.5717889111
+  },
+  {
+    "Date":"2016:Q1",
+    "group":"Bottom 50%",
+    "group_share":1.220451502,
+    "average_share":0.0687158195
+  },
+  {
+    "Date":"2016:Q1",
+    "group":"Middle 40%",
+    "group_share":29.0568130199,
+    "average_share":2.0450041608
+  },
+  {
+    "Date":"2016:Q1",
+    "group":"Next 9%",
+    "group_share":39.3208433994,
+    "average_share":12.2994735717
+  },
+  {
+    "Date":"2016:Q1",
+    "group":"Top 1%",
+    "group_share":30.4018920788,
+    "average_share":85.5868064479
+  },
+  {
+    "Date":"2016:Q2",
+    "group":"Bottom 50%",
+    "group_share":1.205079491,
+    "average_share":0.067485585
+  },
+  {
+    "Date":"2016:Q2",
+    "group":"Middle 40%",
+    "group_share":28.8759638362,
+    "average_share":2.0213514185
+  },
+  {
+    "Date":"2016:Q2",
+    "group":"Next 9%",
+    "group_share":39.3201804258,
+    "average_share":12.2331504853
+  },
+  {
+    "Date":"2016:Q2",
+    "group":"Top 1%",
+    "group_share":30.598776247,
+    "average_share":85.6780125112
+  },
+  {
+    "Date":"2016:Q3",
+    "group":"Bottom 50%",
+    "group_share":1.323437658,
+    "average_share":0.0740427861
+  },
+  {
+    "Date":"2016:Q3",
+    "group":"Middle 40%",
+    "group_share":28.8239104242,
+    "average_share":2.0157755659
+  },
+  {
+    "Date":"2016:Q3",
+    "group":"Next 9%",
+    "group_share":39.20827748,
+    "average_share":12.1866551546
+  },
+  {
+    "Date":"2016:Q3",
+    "group":"Top 1%",
+    "group_share":30.6443744377,
+    "average_share":85.7235264934
+  },
+  {
+    "Date":"2016:Q4",
+    "group":"Bottom 50%",
+    "group_share":1.2990241548,
+    "average_share":0.0729783409
+  },
+  {
+    "Date":"2016:Q4",
+    "group":"Middle 40%",
+    "group_share":28.9595589831,
+    "average_share":2.0336617286
+  },
+  {
+    "Date":"2016:Q4",
+    "group":"Next 9%",
+    "group_share":39.2525109321,
+    "average_share":12.2510044332
+  },
+  {
+    "Date":"2016:Q4",
+    "group":"Top 1%",
+    "group_share":30.48890593,
+    "average_share":85.6423554974
+  },
+  {
+    "Date":"2017:Q1",
+    "group":"Bottom 50%",
+    "group_share":1.3410712379,
+    "average_share":0.0753020987
+  },
+  {
+    "Date":"2017:Q1",
+    "group":"Middle 40%",
+    "group_share":28.8730855605,
+    "average_share":2.0265552242
+  },
+  {
+    "Date":"2017:Q1",
+    "group":"Next 9%",
+    "group_share":39.2805703144,
+    "average_share":12.2535100591
+  },
+  {
+    "Date":"2017:Q1",
+    "group":"Top 1%",
+    "group_share":30.5052728872,
+    "average_share":85.644632618
+  },
+  {
+    "Date":"2017:Q2",
+    "group":"Bottom 50%",
+    "group_share":1.3988906831,
+    "average_share":0.0784140947
+  },
+  {
+    "Date":"2017:Q2",
+    "group":"Middle 40%",
+    "group_share":28.7157178221,
+    "average_share":2.0120559135
+  },
+  {
+    "Date":"2017:Q2",
+    "group":"Next 9%",
+    "group_share":39.3206511317,
+    "average_share":12.2449932776
+  },
+  {
+    "Date":"2017:Q2",
+    "group":"Top 1%",
+    "group_share":30.5647403631,
+    "average_share":85.6645367142
+  },
+  {
+    "Date":"2017:Q3",
+    "group":"Bottom 50%",
+    "group_share":1.4238242532,
+    "average_share":0.079948141
+  },
+  {
+    "Date":"2017:Q3",
+    "group":"Middle 40%",
+    "group_share":28.7149866353,
+    "average_share":2.0154434389
+  },
+  {
+    "Date":"2017:Q3",
+    "group":"Next 9%",
+    "group_share":39.3624501127,
+    "average_share":12.2789604727
+  },
+  {
+    "Date":"2017:Q3",
+    "group":"Top 1%",
+    "group_share":30.4987389987,
+    "average_share":85.6256479474
+  },
+  {
+    "Date":"2017:Q4",
+    "group":"Bottom 50%",
+    "group_share":1.4459680484,
+    "average_share":0.0809617271
+  },
+  {
+    "Date":"2017:Q4",
+    "group":"Middle 40%",
+    "group_share":28.5682849616,
+    "average_share":1.999471646
+  },
+  {
+    "Date":"2017:Q4",
+    "group":"Next 9%",
+    "group_share":39.3852160408,
+    "average_share":12.2512892804
+  },
+  {
+    "Date":"2017:Q4",
+    "group":"Top 1%",
+    "group_share":30.6005309493,
+    "average_share":85.6682773465
+  },
+  {
+    "Date":"2018:Q1",
+    "group":"Bottom 50%",
+    "group_share":1.5224669743,
+    "average_share":0.085721218
+  },
+  {
+    "Date":"2018:Q1",
+    "group":"Middle 40%",
+    "group_share":28.6957278636,
+    "average_share":2.0196109215
+  },
+  {
+    "Date":"2018:Q1",
+    "group":"Next 9%",
+    "group_share":39.3843275291,
+    "average_share":12.3194517771
+  },
+  {
+    "Date":"2018:Q1",
+    "group":"Top 1%",
+    "group_share":30.3974776329,
+    "average_share":85.5752160834
+  },
+  {
+    "Date":"2018:Q2",
+    "group":"Bottom 50%",
+    "group_share":1.5788036178,
+    "average_share":0.0889865205
+  },
+  {
+    "Date":"2018:Q2",
+    "group":"Middle 40%",
+    "group_share":28.6090763072,
+    "average_share":2.015626047
+  },
+  {
+    "Date":"2018:Q2",
+    "group":"Next 9%",
+    "group_share":39.459167814,
+    "average_share":12.3558187673
+  },
+  {
+    "Date":"2018:Q2",
+    "group":"Top 1%",
+    "group_share":30.352952261,
+    "average_share":85.5395686652
+  },
+  {
+    "Date":"2018:Q3",
+    "group":"Bottom 50%",
+    "group_share":1.5739116524,
+    "average_share":0.0885060829
+  },
+  {
+    "Date":"2018:Q3",
+    "group":"Middle 40%",
+    "group_share":28.4875111365,
+    "average_share":2.0024297567
+  },
+  {
+    "Date":"2018:Q3",
+    "group":"Next 9%",
+    "group_share":39.5055707449,
+    "average_share":12.3418028554
+  },
+  {
+    "Date":"2018:Q3",
+    "group":"Top 1%",
+    "group_share":30.4330064662,
+    "average_share":85.567261305
+  },
+  {
+    "Date":"2018:Q4",
+    "group":"Bottom 50%",
+    "group_share":1.5993116041,
+    "average_share":0.0914960983
+  },
+  {
+    "Date":"2018:Q4",
+    "group":"Middle 40%",
+    "group_share":28.9058556932,
+    "average_share":2.0671182893
+  },
+  {
+    "Date":"2018:Q4",
+    "group":"Next 9%",
+    "group_share":39.7016369136,
+    "average_share":12.6184320808
+  },
+  {
+    "Date":"2018:Q4",
+    "group":"Top 1%",
+    "group_share":29.7931957891,
+    "average_share":85.2229535315
+  },
+  {
+    "Date":"2019:Q1",
+    "group":"Bottom 50%",
+    "group_share":1.5872773007,
+    "average_share":0.089444668
+  },
+  {
+    "Date":"2019:Q1",
+    "group":"Middle 40%",
+    "group_share":28.3158923114,
+    "average_share":1.9945361674
+  },
+  {
+    "Date":"2019:Q1",
+    "group":"Next 9%",
+    "group_share":39.7627280491,
+    "average_share":12.4481644971
+  },
+  {
+    "Date":"2019:Q1",
+    "group":"Top 1%",
+    "group_share":30.3341023388,
+    "average_share":85.4678546674
+  },
+  {
+    "Date":"2019:Q2",
+    "group":"Bottom 50%",
+    "group_share":1.6118012181,
+    "average_share":0.0909369573
+  },
+  {
+    "Date":"2019:Q2",
+    "group":"Middle 40%",
+    "group_share":28.3659025033,
+    "average_share":2.0004861915
+  },
+  {
+    "Date":"2019:Q2",
+    "group":"Next 9%",
+    "group_share":39.7292840762,
+    "average_share":12.4528045885
+  },
+  {
+    "Date":"2019:Q2",
+    "group":"Top 1%",
+    "group_share":30.2930122024,
+    "average_share":85.4557722628
+  },
+  {
+    "Date":"2019:Q3",
+    "group":"Bottom 50%",
+    "group_share":1.7224528165,
+    "average_share":0.0975782984
+  },
+  {
+    "Date":"2019:Q3",
+    "group":"Middle 40%",
+    "group_share":28.3709832644,
+    "average_share":2.0090479733
+  },
+  {
+    "Date":"2019:Q3",
+    "group":"Next 9%",
+    "group_share":39.7645575365,
+    "average_share":12.5149625954
+  },
+  {
+    "Date":"2019:Q3",
+    "group":"Top 1%",
+    "group_share":30.1420063826,
+    "average_share":85.3784111328
+  },
+  {
+    "Date":"2019:Q4",
+    "group":"Bottom 50%",
+    "group_share":1.731745477,
+    "average_share":0.0975666787
+  },
+  {
+    "Date":"2019:Q4",
+    "group":"Middle 40%",
+    "group_share":28.3699179017,
+    "average_share":1.9979543057
+  },
+  {
+    "Date":"2019:Q4",
+    "group":"Next 9%",
+    "group_share":39.536451394,
+    "average_share":12.3749268612
+  },
+  {
+    "Date":"2019:Q4",
+    "group":"Top 1%",
+    "group_share":30.3618852273,
+    "average_share":85.5295521543
+  },
+  {
+    "Date":"2020:Q1",
+    "group":"Bottom 50%",
+    "group_share":1.8963682905,
+    "average_share":0.1110564331
+  },
+  {
+    "Date":"2020:Q1",
+    "group":"Middle 40%",
+    "group_share":29.7937109399,
+    "average_share":2.1809999168
+  },
+  {
+    "Date":"2020:Q1",
+    "group":"Next 9%",
+    "group_share":39.3089126615,
+    "average_share":12.7890875905
+  },
+  {
+    "Date":"2020:Q1",
+    "group":"Top 1%",
+    "group_share":29.0010081081,
+    "average_share":84.9188560596
+  },
+  {
+    "Date":"2020:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.0271274088,
+    "average_share":0.1168278851
+  },
+  {
+    "Date":"2020:Q2",
+    "group":"Middle 40%",
+    "group_share":29.4493779301,
+    "average_share":2.1215418705
+  },
+  {
+    "Date":"2020:Q2",
+    "group":"Next 9%",
+    "group_share":38.9221547663,
+    "average_share":12.4620600324
+  },
+  {
+    "Date":"2020:Q2",
+    "group":"Top 1%",
+    "group_share":29.6013398948,
+    "average_share":85.2995702119
+  },
+  {
+    "Date":"2020:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.1191694807,
+    "average_share":0.1215779925
+  },
+  {
+    "Date":"2020:Q3",
+    "group":"Middle 40%",
+    "group_share":29.4928018431,
+    "average_share":2.1150241131
+  },
+  {
+    "Date":"2020:Q3",
+    "group":"Next 9%",
+    "group_share":38.5949943704,
+    "average_share":12.3012077729
+  },
+  {
+    "Date":"2020:Q3",
+    "group":"Top 1%",
+    "group_share":29.7930343057,
+    "average_share":85.4621901215
+  },
+  {
+    "Date":"2020:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.2165583722,
+    "average_share":0.1252704925
+  },
+  {
+    "Date":"2020:Q4",
+    "group":"Middle 40%",
+    "group_share":29.1650507073,
+    "average_share":2.0603564464
+  },
+  {
+    "Date":"2020:Q4",
+    "group":"Next 9%",
+    "group_share":38.2539292515,
+    "average_share":12.0108337924
+  },
+  {
+    "Date":"2020:Q4",
+    "group":"Top 1%",
+    "group_share":30.364461669,
+    "average_share":85.8035392688
+  },
+  {
+    "Date":"2021:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.32457789,
+    "average_share":0.130875312
+  },
+  {
+    "Date":"2021:Q1",
+    "group":"Middle 40%",
+    "group_share":29.2531215771,
+    "average_share":2.0587132344
+  },
+  {
+    "Date":"2021:Q1",
+    "group":"Next 9%",
+    "group_share":37.8861406178,
+    "average_share":11.8500856411
+  },
+  {
+    "Date":"2021:Q1",
+    "group":"Top 1%",
+    "group_share":30.5361599151,
+    "average_share":85.9603258125
+  },
+  {
+    "Date":"2021:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.3515095206,
+    "average_share":0.1318123212
+  },
+  {
+    "Date":"2021:Q2",
+    "group":"Middle 40%",
+    "group_share":29.3427792314,
+    "average_share":2.0559877636
+  },
+  {
+    "Date":"2021:Q2",
+    "group":"Next 9%",
+    "group_share":37.5824802548,
+    "average_share":11.7036735448
+  },
+  {
+    "Date":"2021:Q2",
+    "group":"Top 1%",
+    "group_share":30.7232309932,
+    "average_share":86.1085263704
+  },
+  {
+    "Date":"2021:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.4100035583,
+    "average_share":0.135376849
+  },
+  {
+    "Date":"2021:Q3",
+    "group":"Middle 40%",
+    "group_share":29.5855765828,
+    "average_share":2.0773839319
+  },
+  {
+    "Date":"2021:Q3",
+    "group":"Next 9%",
+    "group_share":37.3363780515,
+    "average_share":11.6516222955
+  },
+  {
+    "Date":"2021:Q3",
+    "group":"Top 1%",
+    "group_share":30.6680418075,
+    "average_share":86.1356169235
+  },
+  {
+    "Date":"2021:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.4487638493,
+    "average_share":0.1369973818
+  },
+  {
+    "Date":"2021:Q4",
+    "group":"Middle 40%",
+    "group_share":29.5590295411,
+    "average_share":2.0671193229
+  },
+  {
+    "Date":"2021:Q4",
+    "group":"Next 9%",
+    "group_share":37.1599842025,
+    "average_share":11.5496381426
+  },
+  {
+    "Date":"2021:Q4",
+    "group":"Top 1%",
+    "group_share":30.8322224071,
+    "average_share":86.2462451527
+  },
+  {
+    "Date":"2022:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.5572010797,
+    "average_share":0.1449932161
+  },
+  {
+    "Date":"2022:Q1",
+    "group":"Middle 40%",
+    "group_share":30.2640589353,
+    "average_share":2.1449639182
+  },
+  {
+    "Date":"2022:Q1",
+    "group":"Next 9%",
+    "group_share":36.8022331944,
+    "average_share":11.5926966529
+  },
+  {
+    "Date":"2022:Q1",
+    "group":"Top 1%",
+    "group_share":30.3765067906,
+    "average_share":86.1173462127
+  },
+  {
+    "Date":"2022:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.7291389326,
+    "average_share":0.1594220644
+  },
+  {
+    "Date":"2022:Q2",
+    "group":"Middle 40%",
+    "group_share":31.4323338715,
+    "average_share":2.2951412869
+  },
+  {
+    "Date":"2022:Q2",
+    "group":"Next 9%",
+    "group_share":36.4961373705,
+    "average_share":11.8439667938
+  },
+  {
+    "Date":"2022:Q2",
+    "group":"Top 1%",
+    "group_share":29.3423898253,
+    "average_share":85.7014698549
+  },
+  {
+    "Date":"2022:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.7177355412,
+    "average_share":0.1589283762
+  },
+  {
+    "Date":"2022:Q3",
+    "group":"Middle 40%",
+    "group_share":31.5560821473,
+    "average_share":2.306679963
+  },
+  {
+    "Date":"2022:Q3",
+    "group":"Next 9%",
+    "group_share":36.4147651524,
+    "average_share":11.8303954131
+  },
+  {
+    "Date":"2022:Q3",
+    "group":"Top 1%",
+    "group_share":29.311417159,
+    "average_share":85.7039962477
+  },
+  {
+    "Date":"2022:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.5937715843,
+    "average_share":0.1498930064
+  },
+  {
+    "Date":"2022:Q4",
+    "group":"Middle 40%",
+    "group_share":31.1823490133,
+    "average_share":2.2525191057
+  },
+  {
+    "Date":"2022:Q4",
+    "group":"Next 9%",
+    "group_share":36.5028824792,
+    "average_share":11.7193708476
+  },
+  {
+    "Date":"2022:Q4",
+    "group":"Top 1%",
+    "group_share":29.7209969232,
+    "average_share":85.8782170403
+  },
+  {
+    "Date":"2023:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.6096435722,
+    "average_share":0.1498212571
+  },
+  {
+    "Date":"2023:Q1",
+    "group":"Middle 40%",
+    "group_share":30.8971820492,
+    "average_share":2.2172829966
+  },
+  {
+    "Date":"2023:Q1",
+    "group":"Next 9%",
+    "group_share":36.5411666464,
+    "average_share":11.6547280883
+  },
+  {
+    "Date":"2023:Q1",
+    "group":"Top 1%",
+    "group_share":29.9520077322,
+    "average_share":85.978167658
+  },
+  {
+    "Date":"2023:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.5739311524,
+    "average_share":0.1477280048
+  },
+  {
+    "Date":"2023:Q2",
+    "group":"Middle 40%",
+    "group_share":31.0261659814,
+    "average_share":2.2258917031
+  },
+  {
+    "Date":"2023:Q2",
+    "group":"Next 9%",
+    "group_share":36.4276579682,
+    "average_share":11.615145413
+  },
+  {
+    "Date":"2023:Q2",
+    "group":"Top 1%",
+    "group_share":29.9722448979,
+    "average_share":86.0112348791
+  },
+  {
+    "Date":"2023:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.5694326864,
+    "average_share":0.1482962049
+  },
+  {
+    "Date":"2023:Q3",
+    "group":"Middle 40%",
+    "group_share":31.2163262078,
+    "average_share":2.2520840554
+  },
+  {
+    "Date":"2023:Q3",
+    "group":"Next 9%",
+    "group_share":36.4424939788,
+    "average_share":11.6849908864
+  },
+  {
+    "Date":"2023:Q3",
+    "group":"Top 1%",
+    "group_share":29.7717471271,
+    "average_share":85.9146288532
+  },
+  {
+    "Date":"2023:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.5049075943,
+    "average_share":0.1426948138
+  },
+  {
+    "Date":"2023:Q4",
+    "group":"Middle 40%",
+    "group_share":30.7441287319,
+    "average_share":2.1892163479
+  },
+  {
+    "Date":"2023:Q4",
+    "group":"Next 9%",
+    "group_share":36.5186977845,
+    "average_share":11.5573763895
+  },
+  {
+    "Date":"2023:Q4",
+    "group":"Top 1%",
+    "group_share":30.2322658893,
+    "average_share":86.1107124488
+  },
+  {
+    "Date":"2024:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.501820352,
+    "average_share":0.1417386525
+  },
+  {
+    "Date":"2024:Q1",
+    "group":"Middle 40%",
+    "group_share":30.5846716747,
+    "average_share":2.1659379669
+  },
+  {
+    "Date":"2024:Q1",
+    "group":"Next 9%",
+    "group_share":36.4795678806,
+    "average_share":11.4817836315
+  },
+  {
+    "Date":"2024:Q1",
+    "group":"Top 1%",
+    "group_share":30.4339400928,
+    "average_share":86.2105397491
+  },
+  {
+    "Date":"2024:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.4760528136,
+    "average_share":0.1405410103
+  },
+  {
+    "Date":"2024:Q2",
+    "group":"Middle 40%",
+    "group_share":30.7444392978,
+    "average_share":2.1813218884
+  },
+  {
+    "Date":"2024:Q2",
+    "group":"Next 9%",
+    "group_share":36.4068241927,
+    "average_share":11.4803058608
+  },
+  {
+    "Date":"2024:Q2",
+    "group":"Top 1%",
+    "group_share":30.3726836959,
+    "average_share":86.1978312406
+  },
+  {
+    "Date":"2024:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.4201476606,
+    "average_share":0.1357652344
+  },
+  {
+    "Date":"2024:Q3",
+    "group":"Middle 40%",
+    "group_share":30.3063328773,
+    "average_share":2.1251525549
+  },
+  {
+    "Date":"2024:Q3",
+    "group":"Next 9%",
+    "group_share":36.4810848097,
+    "average_share":11.3695152468
+  },
+  {
+    "Date":"2024:Q3",
+    "group":"Top 1%",
+    "group_share":30.7924346524,
+    "average_share":86.3695669639
+  },
+  {
+    "Date":"2024:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.444985276,
+    "average_share":0.136672186
+  },
+  {
+    "Date":"2024:Q4",
+    "group":"Middle 40%",
+    "group_share":30.1517844172,
+    "average_share":2.1068175381
+  },
+  {
+    "Date":"2024:Q4",
+    "group":"Next 9%",
+    "group_share":36.4804843833,
+    "average_share":11.3290106161
+  },
+  {
+    "Date":"2024:Q4",
+    "group":"Top 1%",
+    "group_share":30.9227459235,
+    "average_share":86.4274996598
+  },
+  {
+    "Date":"2025:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.431163224,
+    "average_share":0.1363190143
+  },
+  {
+    "Date":"2025:Q1",
+    "group":"Middle 40%",
+    "group_share":30.3073357354,
+    "average_share":2.1242229293
+  },
+  {
+    "Date":"2025:Q1",
+    "group":"Next 9%",
+    "group_share":36.4489596496,
+    "average_share":11.3541584655
+  },
+  {
+    "Date":"2025:Q1",
+    "group":"Top 1%",
+    "group_share":30.8125413909,
+    "average_share":86.3852995909
+  },
+  {
+    "Date":"2025:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.4101735347,
+    "average_share":0.1341173678
+  },
+  {
+    "Date":"2025:Q2",
+    "group":"Middle 40%",
+    "group_share":30.0619756463,
+    "average_share":2.0910491444
+  },
+  {
+    "Date":"2025:Q2",
+    "group":"Next 9%",
+    "group_share":36.4346376386,
+    "average_share":11.2636373094
+  },
+  {
+    "Date":"2025:Q2",
+    "group":"Top 1%",
+    "group_share":31.0932131804,
+    "average_share":86.5111961784
+  },
+  {
+    "Date":"2025:Q3",
+    "group":"Bottom 50%",
+    "group_share":2.388510476,
+    "average_share":0.1311446633
+  },
+  {
+    "Date":"2025:Q3",
+    "group":"Middle 40%",
+    "group_share":29.5443909722,
+    "average_share":2.0277225308
+  },
+  {
+    "Date":"2025:Q3",
+    "group":"Next 9%",
+    "group_share":36.4813813219,
+    "average_share":11.1281312896
+  },
+  {
+    "Date":"2025:Q3",
+    "group":"Top 1%",
+    "group_share":31.5857172299,
+    "average_share":86.7130015163
+  },
+  {
+    "Date":"2025:Q4",
+    "group":"Bottom 50%",
+    "group_share":2.3980612701,
+    "average_share":0.1310280797
+  },
+  {
+    "Date":"2025:Q4",
+    "group":"Middle 40%",
+    "group_share":29.3474579108,
+    "average_share":2.0044009619
+  },
+  {
+    "Date":"2025:Q4",
+    "group":"Next 9%",
+    "group_share":36.4863960182,
+    "average_share":11.0754801616
+  },
+  {
+    "Date":"2025:Q4",
+    "group":"Top 1%",
+    "group_share":31.7680848009,
+    "average_share":86.7890907968
+  },
+  {
+    "Date":"2026:Q1",
+    "group":"Bottom 50%",
+    "group_share":2.398949615,
+    "average_share":0.1314399558
+  },
+  {
+    "Date":"2026:Q1",
+    "group":"Middle 40%",
+    "group_share":29.5224596082,
+    "average_share":2.0219426249
+  },
+  {
+    "Date":"2026:Q1",
+    "group":"Next 9%",
+    "group_share":36.4072928663,
+    "average_share":11.0821024294
+  },
+  {
+    "Date":"2026:Q1",
+    "group":"Top 1%",
+    "group_share":31.6712979105,
+    "average_share":86.76451499
+  },
+  {
+    "Date":"2026:Q2",
+    "group":"Bottom 50%",
+    "group_share":2.3043438748,
+    "average_share":0.1235549989
+  },
+  {
+    "Date":"2026:Q2",
+    "group":"Middle 40%",
+    "group_share":28.7775864894,
+    "average_share":1.9287565467
+  },
+  {
+    "Date":"2026:Q2",
+    "group":"Next 9%",
+    "group_share":36.4307600049,
+    "average_share":10.851974352
+  },
+  {
+    "Date":"2026:Q2",
+    "group":"Top 1%",
+    "group_share":32.487309631,
+    "average_share":87.0957141024
+  }
+]

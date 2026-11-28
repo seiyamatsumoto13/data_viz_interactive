@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: #726658;
+      }
+
+      .cls-5 {
+        font-size: 36px;
+      }
+
+      .cls-5, .cls-6, .cls-7, .cls-8 {
+        font-family: Kavivanar-Regular, Kavivanar;
+      }
+
+      .cls-6 {
+        font-size: 14px;
+      }
+
+      .cls-7 {
+        font-size: 16px;
+      }
+
+      .cls-9 {
+        fill: #ffc739;
+      }
+
+      .cls-10 {
+        fill: url(#linear-gradient);
+        opacity: .08;
+      }
+
+      .cls-8 {
+        font-size: 48px;
+      }
+
+      .cls-11 {
+        letter-spacing: 0em;
+      }
+
+      .cls-12 {
+        fill: #fff;
+      }
+
+      .cls-13 {
+        font-family: Katari-Medium, Katari;
+        font-size: 20px;
+        font-weight: 500;
+      }
+
+      .cls-14 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-15 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-16 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-17 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-18 {
+        letter-spacing: 0em;
+      }
+
+      .cls-19 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-20 {
+        letter-spacing: 0em;
+      }
+
+      .cls-21 {
+        fill: #feb122;
+      }
+
+      .cls-22 {
+        letter-spacing: 0em;
+      }
+
+      .cls-23 {
+        letter-spacing: 0em;
+      }
+
+      .cls-24 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        stroke: #ffc739;
+        stroke-width: .25px;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-25 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-26 {
+        letter-spacing: .01em;
+      }
+
+      .cls-3 {
+        stroke: #000;
+        stroke-width: 3px;
+      }
+
+      .cls-27 {
+        letter-spacing: .01em;
+      }
+    </style>
+    <clipPath id="clippath">
+      <ellipse class="cls-1" cx="5.98" cy="6.44" rx="4.97" ry="5"/>
+    </clipPath>
+    <symbol id="coin" viewBox="0 0 11.83 12.74">
+      <g>
+        <ellipse class="cls-21" cx="5.92" cy="6.44" rx="4.97" ry="5"/>
+        <g class="cls-25">
+          <polygon class="cls-9" points="9.54 12.74 0 2.08 2.3 0 11.83 10.66 9.54 12.74"/>
+        </g>
+        <ellipse class="cls-2" cx="5.92" cy="6.44" rx="3.86" ry="3.89"/>
+      </g>
+    </symbol>
+    <linearGradient id="linear-gradient" x1="343.68" y1="413.44" x2="1104.93" y2="413.44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a5a7a9"/>
+      <stop offset=".14" stop-color="#808285"/>
+      <stop offset=".33" stop-color="#58595b"/>
+      <stop offset=".51" stop-color="#414042"/>
+      <stop offset=".7" stop-color="#4d4d4f"/>
+      <stop offset=".85" stop-color="#7b7d80"/>
+      <stop offset="1" stop-color="#a5a7a9"/>
+    </linearGradient>
+  </defs>
+  <g id="base">
+    <g id="slider">
+      <line id="line" class="cls-3" x1="410.79" y1="731.16" x2="936.49" y2="731.16"/>
+      <g id="dots">
+        <circle cx="410.79" cy="731.16" r="2.47"/>
+        <circle cx="485.89" cy="731.16" r="2.47"/>
+        <circle cx="560.99" cy="731.16" r="2.47"/>
+        <circle cx="636.09" cy="731.16" r="2.47"/>
+        <circle cx="861.39" cy="731.16" r="2.47"/>
+        <circle cx="786.29" cy="731.16" r="2.47"/>
+        <circle cx="711.19" cy="731.16" r="2.47"/>
+        <circle cx="936.49" cy="731.16" r="4.69"/>
+      </g>
+      <g id="years">
+        <text class="cls-6" transform="translate(471.96 720.2)"><tspan x="0" y="0">1995</tspan></text>
+        <text class="cls-6" transform="translate(544.2 720.2)"><tspan x="0" y="0">2000</tspan></text>
+        <text class="cls-6" transform="translate(619.31 720.2)"><tspan x="0" y="0">2005</tspan></text>
+        <text class="cls-6" transform="translate(772.03 720.2)"><tspan x="0" y="0">2015</tspan></text>
+        <text class="cls-6" transform="translate(696.91 720.2)"><tspan x="0" y="0">2010</tspan></text>
+        <text class="cls-6" transform="translate(844.66 720.2)"><tspan x="0" y="0">2020</tspan></text>
+        <text class="cls-6" transform="translate(396.85 720.2)"><tspan x="0" y="0">1990</tspan></text>
+        <text class="cls-6" transform="translate(919.78 720.2)"><tspan x="0" y="0">2025</tspan></text>
+      </g>
+    </g>
+    <path id="map" class="cls-10" d="M1104.48,265.04h0c-6.09-5.85-47.79-2.27-47.79-2.27-.23.79-.55,1.55-.96,2.27-2.27,4.54-6.42,7.86-11.35,9.08-9.92,2.63-150.43,5.14-154.14-5.02-.61-1.63-1.69-3.05-3.11-4.06-6.09-3.31-13.08-4.61-19.95-3.7,0,0-1.08,1.43-2.87,3.47-4.38,6.04-10.16,10.92-16.85,14.22-6.69,1.91-8.24-6.69-7.41-14.22.18-2.03.58-4.03,1.19-5.97,1.67-5.38-14.7-23.9-28.44-32.86-4.05-3.55-9.32-5.39-14.7-5.14-11.11,3.82-69.06-18.88-69.06-18.88h-358.46s-.72,8.01-2.03,15.06v1.91c-.38,2.44-1.1,4.81-2.15,7.05,0,.96-.96,1.43-1.55,1.19-.81-.28-1.58-.68-2.27-1.19-5.5-3.58-16.61-13.02-18.76-7.65-.42,2.62.04,5.32,1.31,7.65,4.9,8.72,8.63,18.04,11.11,27.72v125.1c.37,4.83,2.92,9.23,6.93,11.95,7.05,5.97,16.73,11.23,15.17,23.18v.84c-1.19,14.1,15.65,28.8,27.36,38.83,3.47,2.99,6.45,5.5,8.36,7.53s8.72,10.16,13.98,16.49c7.29,8.84,15.06,17.09,19.36,16.37,7.41-1.31,20.91-6.33,29.51,3.82,7.17,8.36,40.15,16.85,56.64,18.64h9.44c15.79-3.04,32.01-3.04,47.79,0,4.78,1.07,8.69,4.49,10.4,9.08,1.59,5.3,3.96,10.34,7.05,14.94,4.69,7.02,10.19,13.48,16.37,19.24,0,0,6.09-10.16,9.8-17.68l1.08-1.55c2.94-2.21,6.98-2.21,9.92,0,9.33,6.95,15.72,17.13,17.92,28.56.93,3.31,2.21,6.52,3.82,9.56,5.28,9.55,12.73,17.74,21.75,23.9,5.83,4.25,12.12,7.81,18.76,10.63v-10.63c0-6.21,0-16.25.6-23.9v-7.05c1.31-13.86,41.94-26.53,49.35-27.72,7.41-1.19,56.64,21.39,56.64,13.86s7.89-11.95,16.97-17.92l5.26-3.58c3.94-2.63,8.72,0,13.38,3.58,8.6,7.05,16.61,19,17.44,14.1,1.19-7.53,24.61-3.7,27.12,5.14,1.81,6.44,3.24,12.99,4.3,19.6.77,4.34.97,8.75.6,13.14.16,3.92,1.49,7.71,3.82,10.87,6.57,11.11,19.36,24.73,22.1,21.99,2.75-7,4.17-14.46,4.18-21.99.69-7.97.41-15.99-.84-23.9-.36-3.99-2-7.76-4.66-10.75-5.5-8.23-8.6-17.83-8.96-27.72-1-7.93-1-15.96,0-23.9.19-4.41,1.88-8.62,4.78-11.95,3.82-2.99,17.56-13.86,32.02-26.41,9.2-7.89,18.64-16.49,26.05-23.9,10.63-10.87,16.97-19.72,11.95-21.51-8.01-2.99-9.08-8.6-8.24-17.33.6-6.09,2.27-13.74,3.35-23.06-.06-.32-.06-.64,0-.96,2.75-21.03,17.21,4.3,23.9-23.9,1.23-5.68,4.34-10.78,8.84-14.46,16.61-14.34,48.75-14.34,42.9-18.4-1.88-1.4-3.26-3.37-3.94-5.62-2.52-9.03.47-18.7,7.65-24.73,3.7-2.87,11.95-8.24,19.12-14.1,11.95-10.51,24.14-21.03,21.15-24.97Z"/>
+  </g>
+  <g id="_1_wealth_group" data-name="1_wealth_group">
+    <g id="icon_bottom50">
+      <circle class="cls-4" cx="1036.05" cy="525.02" r="10"/>
+      <path class="cls-4" d="M1010.97,568.25v-15.67c0-4.87,2.68-7.94,8.05-9.19l8.97-2.09,8.05,8.98,8.05-8.98,8.97,2.09c5.37,1.25,8.05,4.32,8.05,9.19v15.67h-50.16Z"/>
+    </g>
+    <g id="icon_middle40">
+      <path class="cls-4" d="M328.71,486.54v-17.55c0-4.73,2.46-7.59,7.38-8.56l10.33-2.72,9.22,11.7,9.22-11.7,10.33,2.72c4.92.97,7.38,3.83,7.38,8.56v17.55h-53.84Z"/>
+      <path class="cls-12" d="M358.17,465.08l2.38,7.55-4.92,3.54-4.92-3.54,2.38-7.55h5.08Z"/>
+      <circle class="cls-4" cx="355.63" cy="443.31" r="10"/>
+    </g>
+    <g id="icon_next9">
+      <path class="cls-4" d="M1025.12,264.94v-7.44c0-2.43,1.2-3.65,3.6-3.65h14.66c2.4,0,3.6,1.22,3.6,3.65v7.44h-21.85ZM1021.32,264.94h29.46c1.17,0,1.76.92,1.76,2.75s-.59,2.75-1.76,2.75h-29.46c-1.17,0-1.76-.92-1.76-2.75s.59-2.75,1.76-2.75Z"/>
+      <circle class="cls-4" cx="1036.05" cy="274.67" r="10"/>
+      <path class="cls-4" d="M1009.12,317.58v-17.17c0-4.63,2.46-7.42,7.38-8.38l10.33-2.66,9.22,11.44,9.22-11.44,10.33,2.66c4.92.95,7.38,3.75,7.38,8.38v17.17h-53.84Z"/>
+      <rect class="cls-12" x="1024.54" y="263.31" width="22.77" height="1.63"/>
+    </g>
+    <g id="icon_top1">
+      <path class="cls-4" d="M345.8,170.04l-2.12-11.57,6.85,3.01,5.1-7.21,4.98,7.21,6.97-3.01-2.24,11.57h-19.54Z"/>
+      <circle class="cls-4" cx="355.63" cy="176.05" r="10"/>
+      <path class="cls-4" d="M326.86,219.28v-17.55c0-4.73,2.63-7.59,7.88-8.56l11.03-2.72,9.85,11.7,9.85-11.7,11.03,2.72c5.25.97,7.88,3.83,7.88,8.56v17.55h-57.52Z"/>
+      <rect class="cls-12" x="344.24" y="168.42" width="22.77" height="1.63"/>
+    </g>
+    <g>
+      <use width="11.83" height="12.74" transform="translate(869.16 520.46)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(867.59 540.38)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(880.93 533.47)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(825.75 541.7)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(832.83 518.43)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(845.99 543.17)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(848.71 510.09)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(852.86 529.64)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(836.28 532.12)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(844.31 559.2)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(825.08 559.78)" xlink:href="#coin"/>
+    </g>
+    <g>
+      <use width="11.83" height="12.74" transform="translate(459.51 189.66)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(551.39 211.07)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(523.6 228.23)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(538.27 184.06)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(530.03 216.93)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(465.56 206.01)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(519 195.43)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(482.72 216.27)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(474.98 238.42)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(452.02 225.3)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(464.38 248.46)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(492.6 197.29)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(458.31 286.52)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(496.42 212.13)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(491.36 287.11)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(511.57 230.06)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(483.3 276.08)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(492.57 257.31)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(443.81 246.05)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(558.72 262.37)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(450.32 267.31)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(565.47 286.32)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(464.24 301.2)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(591.28 332.23)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(538.97 319.51)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(608.11 333.36)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(477.74 313.56)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(640.69 286.03)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(456.63 331.62)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(655.34 268.22)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(507.77 350.06)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(613.56 273.19)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(532.55 274.18)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(596.6 273.5)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(500.51 269.01)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(575.1 297.12)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(468.2 271.73)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(587.86 310.81)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(475.17 258.42)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(618.62 297.99)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(501.58 247.57)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(631.58 251)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(588.46 285.34)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(644.44 229.45)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(511.45 299.28)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(608.96 207.8)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(601.96 299.3)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(596.18 191.23)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(603.26 259.1)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(565.68 181.72)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(562.85 250.55)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(543.15 199.69)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(554.5 276.11)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(572.05 215.02)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(545.42 260.6)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(588.01 212.69)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(553.62 299.81)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(604.25 227.67)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(524.75 291.84)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(572.18 230.38)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(526.36 308.79)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(589.43 251.11)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(490.69 336.56)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(549.06 231.42)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(521.25 335.99)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(525.2 257.8)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(517.69 321.25)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(539.92 240.41)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(541.46 297.92)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(542.56 284.97)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(503.5 327.19)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(576.14 268.56)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(576.24 320.57)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(516.62 272.42)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(575.79 349.99)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(489.97 301.42)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(557.06 350.47)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(545.4 339.09)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(556.96 334.18)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(570.75 334.31)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(560.32 321.48)" xlink:href="#coin"/>
+    </g>
+    <g>
+      <use width="11.83" height="12.74" transform="translate(908.04 414.6)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(916.35 404.68)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(941.13 350.94)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(937.78 385.1)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(885.6 372.06)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(899.17 387.27)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(889.4 340.67)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(912.76 360.14)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(895.87 295.7)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(887.21 321.33)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(895.81 263)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(776.7 324.24)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(819.12 256.6)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(816.99 287.48)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(875.8 294.95)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(829.74 285.17)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(911.88 301.81)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(857.44 262.82)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(921.11 323.63)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(829.79 269.65)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(897.22 331.31)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(870.97 277.04)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(865.46 346.99)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(863.04 285.76)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(838.52 321.13)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(920.46 291.24)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(852.14 316.4)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(934.94 303.19)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(867.98 317.91)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(895.14 278.64)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(768.69 337.29)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(844.73 270.12)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(787.91 302.87)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(834.23 301.59)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(770.98 283.05)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(845.38 286.86)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(799.14 283.14)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(786.21 398.6)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(756.91 313.65)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(786.68 346.1)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(821.23 324.59)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(835.41 413.76)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(803.78 330.3)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(801.1 393.4)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(834.17 336.01)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(796.38 364.8)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(797.79 377.61)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(816.09 309.92)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(822.47 361.35)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(802.94 309.97)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(807.28 417.29)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(816.27 346.22)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(862.21 393.24)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(871.87 334.19)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(866.28 407.15)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(850.98 339.25)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(882.91 416.14)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(804.59 353.58)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(874.44 386.86)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(860.02 374.98)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(819.19 387.34)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(756.75 352.1)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(819.88 373.11)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(743.65 370.13)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(890.08 356.07)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(767.69 385.81)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(836.81 352.23)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(840.42 398.22)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(843.64 383.03)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(822.99 406.89)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(827.92 387.74)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(846.96 369.94)" xlink:href="#coin"/>
+    </g>
+    <g>
+      <use width="11.83" height="12.74" transform="translate(456.85 521.21)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(567.9 530.24)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(555.56 542.76)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(525.89 439.45)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(581.04 494.97)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(579.96 478.12)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(522.71 556.3)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(536.32 449.4)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(507.52 505.96)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(520.23 485.71)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(483.4 484.9)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(484.47 508.71)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(483.57 472.09)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(484.58 534.08)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(524.81 471.84)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(506.5 538.7)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(511.76 524.06)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(470.68 498.33)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(499.79 528.8)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(493.87 493.08)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(533.31 530.25)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(500.16 440.81)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(559.05 517.96)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(512.23 454.64)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(589.93 531.47)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(460.51 483.61)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(589.52 510.96)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(541.5 474.32)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(627.48 495.61)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(523.59 542.38)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(637.14 466.85)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(560.73 568.5)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(556.02 480.4)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(581.32 553.95)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(506.19 483.66)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(577.9 521.85)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(470.52 511.63)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(558.65 441.7)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(523.88 509.44)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(572.12 427.31)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(490.84 561.04)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(471.7 463.29)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(548.81 531.79)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(489.24 456.22)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(567.03 499.63)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(501.37 458.96)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(566.75 459.24)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(538.01 498.57)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(580.62 462.51)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(550.34 507.38)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(596.45 458.33)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(606.49 489.62)" xlink:href="#coin"/>
+      <use width="11.83" height="12.74" transform="translate(608.14 476.31)" xlink:href="#coin"/>
+    </g>
+    <text id="text_bottom50" class="cls-13" transform="translate(983.89 592.46)"><tspan class="cls-26" x="0" y="0">B</tspan><tspan x="12.18" y="0">o</tspan><tspan class="cls-19" x="21.86" y="0">t</tspan><tspan class="cls-18" x="28.58" y="0">t</tspan><tspan class="cls-22" x="35.44" y="0">o</tspan><tspan x="45.06" y="0">m 50%</tspan></text>
+    <text id="text_middle40" class="cls-13" transform="translate(307.56 513.52)"><tspan class="cls-17" x="0" y="0">M</tspan><tspan class="cls-24" x="17.98" y="0">i</tspan><tspan class="cls-27" x="24.28" y="0">d</tspan><tspan x="35.62" y="0">d</tspan><tspan class="cls-24" x="46.76" y="0">l</tspan><tspan x="52.7" y="0">e 40%</tspan></text>
+    <text id="text_next9" class="cls-13" transform="translate(1000.78 347.63)"><tspan class="cls-15" x="0" y="0">N</tspan><tspan x="14.3" y="0">ext 9%</tspan></text>
+    <text id="text_top1" class="cls-13" transform="translate(324.7 244.59)"><tspan class="cls-14" x="0" y="0">T</tspan><tspan class="cls-22" x="12.22" y="0">o</tspan><tspan x="21.84" y="0">p 1%</tspan></text>
+    <text id="value_bottom50" class="cls-8" transform="translate(825.93 559.84)"><tspan x="0" y="0">24</tspan></text>
+    <text id="value_middle40" class="cls-8" transform="translate(502.42 514.24)"><tspan x="0" y="0">296</tspan></text>
+    <text id="value_next9" class="cls-8" transform="translate(819.06 363.21)"><tspan x="0" y="0">365</tspan></text>
+    <text id="value_top1" class="cls-8" transform="translate(510.85 286.17)"><tspan x="0" y="0">315</tspan></text>
+    <use width="11.83" height="12.74" transform="translate(645.3 187.71)" xlink:href="#coin"/>
+  </g>
+  <g id="text">
+    <text id="scale2" class="cls-6" transform="translate(51.41 362.2)"><tspan x="0" y="0">Per Pe</tspan><tspan class="cls-23" x="38.05" y="0">r</tspan><tspan x="42.48" y="0">son</tspan></text>
+    <line id="scale_line" class="cls-3" x1="49.08" y1="343.19" x2="169.5" y2="343.19"/>
+    <text id="scale1" class="cls-7" transform="translate(51.44 338.2)"><tspan x="0" y="0">Total Share</tspan></text>
+    <text id="topic3" class="cls-6" transform="translate(48.71 262.56)"><tspan x="0" y="0">Race/Ethnisity</tspan></text>
+    <text id="topic2" class="cls-6" transform="translate(48.17 239.7)"><tspan x="0" y="0">S</tspan><tspan class="cls-20" x="8.74" y="0">e</tspan><tspan class="cls-11" x="15.96" y="0">x</tspan></text>
+    <line id="topic_line" class="cls-3" x1="49.08" y1="219.82" x2="169.5" y2="219.82"/>
+    <text id="topic1" class="cls-7" transform="translate(48.17 214.22)"><tspan x="0" y="0">W</tspan><tspan class="cls-16" x="14.38" y="0">e</tspan><tspan x="22.58" y="0">alth Group</tspan></text>
+    <text id="title" class="cls-5" transform="translate(49.49 89.64)"><tspan x="0" y="0">If America had 1000 coins</tspan></text>
+  </g>
+</svg>
