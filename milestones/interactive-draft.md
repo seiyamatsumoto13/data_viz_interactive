@@ -6,9 +6,9 @@ Seiya Matsumoto
 
 The goal of this project is to help users intuitively understand economic inequality in the United States by visualizing monetary distributions using 1,000 coins.
 
-The original concept remains the same with the first proposal, but I increased the number of coins from 100 to 1,000 and expanded the topics to wealth groups, sex, and race/ethnicity.
+The original concept remains the same as in the initial proposal, but I increased the number of coins from 100 to 1,000 and expanded the topics to wealth groups, sex, and race/ethnicity.
 
-Users can compare total monetary shares and relative average amounts per household or person to compare them equaly, as well as explore how these distributions have changed over time.
+Users can compare total monetary shares and relative average amounts per household or person, as well as explore how these distributions have changed over time.
 
 ## Data Challenges
 
