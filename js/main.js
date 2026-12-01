@@ -23,8 +23,6 @@ d3.select("#chart")
 
 const svg = d3.select(svgNode);
 
-svg.attr("width", "100%")
-    .style("height", "auto");
 
 // Remove the original Symbol Sets and sample coin
 svg.select("#_1_wealth_group")
@@ -86,11 +84,11 @@ const coinElements = coinLayer.selectAll("use")
 
 // Group colors: preserve the original coin artwork and its highlights.
 const groupColors = {
-    "Top 1%": "#e05451", "Next 9%": "#f4a68b",
+    "Top 1%": "#f98381", "Next 9%": "#e99b5f",
     "Middle 40%": "#f6c144", "Bottom 50%": "#c49a6c",
-    Male: "#35a990", Female: "#f1d047",
-    Asian: "#f94414", White: "#d1e487", Hispanic: "#eeaa2b",
-    Black: "#a59f2f", Other: "#bcbec0"
+    Male: "#43c9ac", Female: "#f8ae53",
+    Asian: "#ffa288", White: "#9ed096", Hispanic: "#eeaa2b",
+    Black: "#c4bd3d", Other: "#caa986"
 };
 // Use inherited CSS variables so each SVG use can have its own colors.
 const coinSymbol = svg.select("#coin");
@@ -183,8 +181,6 @@ const navLabels = {
 for (const [id, item] of Object.entries(navLabels)) {
     svg.select(`#${id}`).attr("transform", null)
         .attr("x", 48.17).attr("y", item.y)
-        .style("letter-spacing", "normal")
-        .style("font-kerning", "normal")
         .style("font-size", "14pt").text(item.text);
 }
 function updateNavigation(ids, selected, lineId) {
@@ -317,7 +313,7 @@ function showWealth(animateLabels = true) {
 
         for (let i = 0; i < group.count; i++) {
             coins[index].targetX = position.x + (Math.random() - 0.5) * 200;
-            coins[index].targetY = position.y + (Math.random() - 0.5) * 10;
+            coins[index].targetY = position.y + (Math.random() - 0.5) * 50;
             coins[index].group = group.group;
 
             index++;
@@ -334,7 +330,6 @@ function showWealth(animateLabels = true) {
 
 // Activate Wealth Group navigation
 svg.select("#topic1")
-    .style("cursor", "pointer")
     .on("click", () => showWealth());
 
 
@@ -505,7 +500,6 @@ function showSex(animateLabels = true) {
 
 // Activate Sex navigation
 svg.select("#topic2")
-    .style("cursor", "pointer")
     .on("click", () => showSex());
 
 
@@ -550,8 +544,7 @@ for (const [group, p] of Object.entries(racePositions)) {
         if (kind === "value") {
             d3.select(clone).attr("transform", null).attr("x", p.x).attr("y", p.y)
                 .attr("text-anchor", "middle").attr("dominant-baseline", "central")
-                .style("font-family", "Kavivanar-Regular, Kavivanar, cursive")
-                .style("font-size", "48px").style("fill", "black").text("");
+                .text("");
         }
     }
 }
@@ -593,7 +586,7 @@ function showRace(animateLabels = true) {
     }
     moveCoins(animateLabels ? 1000 : 0);
 }
-svg.select("#topic3").style("cursor", "pointer").on("click", () => showRace());
+svg.select("#topic3").on("click", () => showRace());
 
 // Shared timeline: wealth uses Q4; earnings use available annual records.
 const availableYears = Object.fromEntries(Object.entries(datasets).map(([topic, rows]) => {
@@ -666,8 +659,8 @@ function setMode(mode) {
     else if (activeTopic === "sex") showSex(false);
     else if (activeTopic === "race") showRace(false);
 }
-svg.select("#scale1").style("cursor", "pointer").on("click", () => setMode("group_share"));
-svg.select("#scale2").style("cursor", "pointer").on("click", () => setMode("average_share"));
+svg.select("#scale1").on("click", () => setMode("group_share"));
+svg.select("#scale2").on("click", () => setMode("average_share"));
 
 
 

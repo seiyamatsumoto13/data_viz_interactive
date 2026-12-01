@@ -1,0 +1,23 @@
+/* Main visualization */
+#chart svg {
+    width: 100%;
+    height: auto;
+}
+
+/* Navigation labels */
+#topic1,
+#topic2,
+#topic3,
+#scale1,
+#scale2 {
+    cursor: pointer;
+    letter-spacing: normal;
+    font-kerning: normal;
+}
+
+/* Race and ethnicity numerical labels */
+[id^="race_value_"] {
+    font-family: Kavivanar-Regular, Kavivanar, cursive;
+    font-size: 48px;
+    fill: black;
+}
