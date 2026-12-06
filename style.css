@@ -1,7 +1,25 @@
 /* Main visualization */
-#chart svg {
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+#chart {
     width: 100%;
-    height: auto;
+    height: 100dvh;
+    box-sizing: border-box;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#chart svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
 }
 
 /* Navigation labels */

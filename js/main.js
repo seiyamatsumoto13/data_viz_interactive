@@ -1,5 +1,23 @@
+// Animation settings (milliseconds). Adjust these to taste.
+const timing = {
+    title: 300, titleFade: 600,
+    map: 600, mapFade: 900,
+    introduction: 2000, introFade: 900,
+    introNavFade: 500, navActivateFade: 750,
+    summaryDelay: 200, summaryFade: 800, summaryExitFade: 600,
+    summaryOpacity: 0.50,
+    introExit: 300, introExitFade: 500,
+    coinStart: 1200, coinSpread: 2700, coinFade: 1350,
+    groups: 5000, movement: 5000, numbers: 7500,
+    iconFade: 1250, numberFade: 1250,
+    navigation: 550, measureFade: 350, trendFade: 800,
+    switchMovement: 850, switchIcons: 1300, switchNumbers: 2800,
+    tooltipDelay: 400, tooltipFade: 400
+};
+
 // Load SVG designs
 const designs = {
+    intro: await d3.xml("images/intro.svg"),
     wealth: await d3.xml("images/topic1.svg"),
     sex: await d3.xml("images/topic2.svg"),
     race: await d3.xml("images/topic3.svg")
@@ -39,34 +57,38 @@ svg.select("#slider")
 svg.select("#topic_line")
     .style("display", "none");
 
-svg.select("#scale_line")
-    .style("display", "none");
+
 
 // Select the US map
 const map = svg.select("#map").node();
 const bounds = map.getBBox();
+const mapOpacity = Number(getComputedStyle(map).opacity);
 
-// Generate a random position inside the map
-function randomPosition() {
-    let x;
-    let y;
-
-    do {
-        x = bounds.x + Math.random() * bounds.width;
-        y = bounds.y + Math.random() * bounds.height;
-    } while (!map.isPointInFill(new DOMPoint(x, y)));
-
-    return { x, y };
-}
-
-// Generate exactly 1,000 coins
+// Pack coins on a lightly jittered hexagonal lattice inside the map.
 const coinCount = 1000;
 const coinSize = 12;
-
-const coins = d3.range(coinCount).map(id => ({
-    id: id,
-    ...randomPosition()
-}));
+function mapPositions() {
+    for (let size = coinSize; size >= 4; size -= 0.25) {
+        const spacing = size + 2.6;
+        const points = [];
+        for (let row = 0, y = bounds.y + size/2; y < bounds.y + bounds.height; row++, y += spacing * Math.sqrt(3)/2) {
+            for (let x = bounds.x + size/2 + (row % 2)*spacing/2; x < bounds.x + bounds.width; x += spacing) {
+                const px = x + (Math.random()-0.5)*1.6;
+                const py = y + (Math.random()-0.5)*1.6;
+                if (map.isPointInFill(new DOMPoint(px,py)) &&
+                    d3.range(8).every(i => map.isPointInFill(new DOMPoint(px+size/2*Math.cos(i*Math.PI/4),py+size/2*Math.sin(i*Math.PI/4))))) points.push({x:px,y:py});
+            }
+        }
+        if (points.length >= coinCount) return {size, points:d3.shuffle(points).slice(0,coinCount)};
+    }
+    throw new Error("Unable to pack coins inside map");
+}
+const initialLayout = mapPositions();
+const coins = initialLayout.points.map((p,id) => ({id,...p}));
+// A loose wave from northeast to southwest, with randomized local arrivals.
+const arrivalOrder = [...coins];
+coins.forEach(d => { d.arrivalScore = -(d.x-bounds.x)/bounds.width + (d.y-bounds.y)/bounds.height + Math.random()*0.65; });
+arrivalOrder.sort((a,b) => a.arrivalScore-b.arrivalScore).forEach((d,i) => { d.arrivalRank=i; });
 
 // Create the dynamic coin layer
 const coinLayer = svg.append("g")
@@ -85,27 +107,20 @@ const coinElements = coinLayer.selectAll("use")
 // Group colors: preserve the original coin artwork and its highlights.
 const groupColors = {
     "Top 1%": "#f98381", "Next 9%": "#e99b5f",
-    "Middle 40%": "#f6c144", "Bottom 50%": "#c49a6c",
+    "Middle 40%": "#f6c144", "Bottom 50%": "#c6a989",
     Male: "#43c9ac", Female: "#f8ae53",
     Asian: "#ffa288", White: "#9ed096", Hispanic: "#eeaa2b",
     Black: "#c4bd3d", Other: "#caa986"
 };
 // Use inherited CSS variables so each SVG use can have its own colors.
 const coinSymbol = svg.select("#coin");
-coinSymbol.select(".cls-21").style("fill", "var(--coin-base, #feb122)");
-coinSymbol.select(".cls-9").style("fill", "var(--coin-highlight, #ffc739)");
-coinSymbol.select(".cls-2").style("stroke", "var(--coin-highlight, #ffc739)");
+coinSymbol.select(".cls-35").style("fill", "var(--coin-base, #feb122)");
+coinSymbol.select(".cls-19").style("fill", "var(--coin-highlight, #ffc739)");
+coinSymbol.select(".cls-4").style("stroke", "var(--coin-highlight, #ffc739)");
 function updateCoinColors() {
-    coinElements.interrupt("coin-color").transition("coin-color").duration(1200)
-        .styleTween("--coin-base", function(d) {
-            const from = this.style.getPropertyValue("--coin-base") || "#feb122";
-            return d3.interpolateRgb(from, groupColors[d.group] || "#feb122");
-        })
-        .styleTween("--coin-highlight", function(d) {
-            const from = this.style.getPropertyValue("--coin-highlight") || "#ffc739";
-            const to = d3.interpolateRgb(groupColors[d.group] || "#feb122", "#ffffff")(0.30);
-            return d3.interpolateRgb(from, to);
-        });
+    coinElements.interrupt("coin-color")
+        .style("--coin-base", d => groupColors[d.group] || "#feb122")
+        .style("--coin-highlight", d => d3.interpolateRgb(groupColors[d.group] || "#feb122", "#ffffff")(0.30));
 }
 
 // Confirm the number of coins
@@ -171,35 +186,55 @@ shiftArtwork(svg.selectAll("#icon_top1, #text_top1"), 0, 20);
 
 // Replace Illustrator's individually positioned tspans with normal text.
 // Fixed baselines leave room for the larger selected label and underline.
-const navLabels = {
-    topic1: { text: "Wealth Group", y: 214.22 },
-    topic2: { text: "Sex", y: 248.22 },
-    topic3: { text: "Race/Ethnicity", y: 282.22 },
-    scale1: { text: "Total Share", y: 350.22 },
-    scale2: { text: "Per Person", y: 384.22 }
-};
-for (const [id, item] of Object.entries(navLabels)) {
-    svg.select(`#${id}`).attr("transform", null)
-        .attr("x", 48.17).attr("y", item.y)
-        .style("font-size", "14pt").text(item.text);
+const basicColor = "#414042";
+svg.selectAll("#icon_top1 *, #icon_next9 *, #icon_middle40 *, #icon_bottom50 *").each(function() {
+    const fill = getComputedStyle(this).fill;
+    if (fill !== "none" && fill !== "rgb(255, 255, 255)") d3.select(this).style("fill", basicColor);
+});
+svg.selectAll("#navigation *").each(function() {
+    const c = getComputedStyle(this);
+    for (const key of ["fill", "stroke"]) {
+        if (c[key] === "rgb(88, 89, 91)") d3.select(this).style(key, basicColor);
+    }
+});
+let currentTopicLabel = null;
+let currentScaleLabel = null;
+function updateTopicFont(selected) {
+    if (currentTopicLabel === selected) return;
+    currentTopicLabel = selected;
+    const names = {topic1:"Wealth Group", topic2:"Sex", topic3:"Race/Ethnicity"};
+    const line = svg.select("#topic_line");
+    line.interrupt("nav").transition("nav").duration(timing.navigation/2).style("opacity",0);
+    for (const [id,name] of Object.entries(names)) {
+        const label = svg.select(`#${id}`);
+        label.text(name).interrupt("nav").transition("nav").duration(timing.navigation)
+            .style("font-size", id === selected ? "14pt" : "12pt")
+            .on("end", function() {
+                if (id !== selected || currentTopicLabel !== selected) return;
+                const box = this.getBBox();
+                const matrix = line.node().parentNode.getCTM().inverse().multiply(this.getCTM());
+                const y = (this.y.baseVal.numberOfItems ? this.y.baseVal.getItem(0).value : 0)+1.5;
+                const a = new DOMPoint(box.x,y).matrixTransform(matrix);
+                const b = new DOMPoint(box.x+box.width,y).matrixTransform(matrix);
+                line.interrupt("nav").attr("transform",null).attr("x1",a.x).attr("x2",b.x).attr("y1",a.y).attr("y2",b.y)
+                    .style("display",null).transition("nav").duration(timing.navigation/2).style("opacity",1);
+            });
+    }
 }
-function updateNavigation(ids, selected, lineId) {
-    ids.forEach(id => svg.select(`#${id}`)
-        .style("font-size", id === selected ? "16pt" : "14pt"));
-    const label = svg.select(`#${selected}`).node();
-    const box = label.getBBox();
-    svg.select(`#${lineId}`).attr("transform", null)
-        .attr("x1", box.x).attr("x2", box.x + box.width)
-        .attr("y1", box.y + box.height + 3)
-        .attr("y2", box.y + box.height + 3);
+function updateScaleFont(selected, immediate = false) {
+    if (!immediate && currentScaleLabel === selected) return;
+    currentScaleLabel = selected;
+    const total = selected === "scale1";
+    const label = svg.select("#scale1").interrupt("measure");
+    const write = () => label.text(total ? "Total Share" : "Per Person").attr("transform",null)
+        .attr("x",total ? 49.09 : 144.06).attr("y",401.41).attr("text-anchor",total ? "start" : "middle");
+    if (immediate) write().style("opacity",1);
+    else label.transition("measure").duration(timing.measureFade).style("opacity",0).on("end", () => {
+        write().transition("measure").duration(timing.measureFade).style("opacity",1);
+    });
+    svg.select("#scale_left").interrupt("measure").transition("measure").duration(timing.measureFade).style("fill",total ? basicColor : "white").style("stroke",basicColor);
+    svg.select("#scale_right").interrupt("measure").transition("measure").duration(timing.measureFade).style("fill",total ? "white" : basicColor).style("stroke",basicColor);
 }
-function updateTopicFont(selectedTopic) {
-    updateNavigation(["topic1", "topic2", "topic3"], selectedTopic, "topic_line");
-}
-function updateScaleFont(selectedScale) {
-    updateNavigation(["scale1", "scale2"], selectedScale, "scale_line");
-}
-
 // Allocate 1000 coins based on percentages
 function allocateCoins(data, mode) {
     if (data.some(d => !Number.isFinite(d[mode]))) {
@@ -233,23 +268,38 @@ function moveCoins(delay = 1000) {
     simulation.stop();
     movementTimer = setTimeout(() => {
         updateCoinColors();
+        coinElements.attr("width", coinSize).attr("height", coinSize);
+        coins.forEach(d => { d.vx = d.vy = 0; });
         simulation
-            .force("x", d3.forceX(d => d.targetX).strength(0.07))
-            .force("y", d3.forceY(d => d.targetY).strength(0.07))
+            .force("x", d3.forceX(d => d.targetX).strength(0.1))
+            .force("y", d3.forceY(d => d.targetY).strength(0.1))
             .alpha(1).restart();
     }, delay);
 }
 
+function fadeGroupOut(layer) {
+    layer.selectAll("*").interrupt();
+    if (layer.style("display") === "none") return;
+    layer.interrupt("group").transition("group").duration(timing.iconFade)
+        .style("opacity",0).on("end", () => layer.style("display","none"));
+}
+function revealGroup(layer) {
+    const result = layer.interrupt("group").style("opacity",1).style("display",null).raise();
+    svg.select("#navigation").raise();
+    return result;
+}
 // Display wealth distribution
-function showWealth(animateLabels = true) {
+function showWealth(animateLabels = true, opening = false) {
+    introLayer.style("display", "none");
+    coinLayer.style("display", null);
     activeTopic = "wealth";
     selectedYear = nearestYear(selectedYear, availableYears[activeTopic]);
     updateModeNavigation();
     setTimelineEnabled(true);
-    raceLayer.style("display", "none");
+    fadeGroupOut(raceLayer);
     updateTopicFont("topic1");
     // Hide Sex illustrations
-    sexLayer.style("display", "none");
+    fadeGroupOut(sexLayer);
 
     // Reset navigation underline
     svg.select("#topic_line")
@@ -267,9 +317,7 @@ function showWealth(animateLabels = true) {
     const groups = allocateCoins(data, selectedMode);
 
     // Show the wealth group
-    svg.select("#_1_wealth_group")
-        .style("display", null)
-        .raise();
+    revealGroup(svg.select("#_1_wealth_group"));
 
     // Fade in icons and group names
     if (animateLabels) {
@@ -280,7 +328,8 @@ function showWealth(animateLabels = true) {
         .interrupt()
         .style("opacity", 0)
         .transition()
-        .duration(1000)
+        .delay(opening ? 0 : timing.switchIcons)
+        .duration(timing.iconFade)
         .style("opacity", 1);
 
     // Fade in numerical labels afterward
@@ -290,8 +339,8 @@ function showWealth(animateLabels = true) {
         .interrupt()
         .style("opacity", 0)
         .transition()
-        .delay(400)
-        .duration(1000)
+        .delay(opening ? timing.numbers-timing.groups : timing.switchNumbers)
+        .duration(timing.numberFade)
         .style("opacity", 1);
 
     }
@@ -312,8 +361,8 @@ function showWealth(animateLabels = true) {
         const position = wealthPositions[group.group];
 
         for (let i = 0; i < group.count; i++) {
-            coins[index].targetX = position.x + (Math.random() - 0.5) * 200;
-            coins[index].targetY = position.y + (Math.random() - 0.5) * 50;
+            coins[index].targetX = position.x + (Math.random() - 0.5) * Math.min(200, Math.max(0, (group.count - 1) * 2));
+            coins[index].targetY = position.y + (Math.random() - 0.5) * Math.min(50, Math.max(0, (group.count - 1) * 0.5));
             coins[index].group = group.group;
 
             index++;
@@ -325,12 +374,12 @@ function showWealth(animateLabels = true) {
             .text(group.count);
     });
 
-    moveCoins(animateLabels ? 1000 : 0);
+    moveCoins(animateLabels ? (opening ? timing.movement-timing.groups : timing.switchMovement) : 0);
 }
 
 // Activate Wealth Group navigation
 svg.select("#topic1")
-    .on("click", () => showWealth());
+    .on("click", () => navigateTopic("wealth"));
 
 
 
@@ -359,16 +408,18 @@ sexElementIds.forEach(id => {
     }
 });
 
-sexLayer.style("display", "none");
+sexLayer.selectAll("#icon_male, #icon_female, #icon_male *, #icon_female *").style("fill", basicColor);
+sexLayer.selectAll("#value_male, #value_female").attr("class", null).style("font-family", "Kavivanar-Regular, Kavivanar, cursive").style("font-size", "48px").style("fill", basicColor);
+fadeGroupOut(sexLayer);
 
 // // Fix Sex labels while preserving the original font
 // sexLayer.select("#text_male")
 //     .text("Male")
-//     .style("fill", "#000000");
+//     .style("fill", "#414042");
 
 // sexLayer.select("#text_female")
 //     .text("Female")
-//     .style("fill", "#000000");
+//     .style("fill", "#414042");
 
 // Get the original font style from Topic 1
 const originalLabel = d3.select("#text_top1");
@@ -384,7 +435,7 @@ sexLayer.select("#text_male")
     .style("font-size", originalFont.fontSize)
     .style("font-weight", originalFont.fontWeight)
     .style("font-style", originalFont.fontStyle)
-    .style("fill", "#000000");
+    .style("fill", "#414042");
 
 sexLayer.select("#text_female")
     .text("Female")
@@ -392,7 +443,7 @@ sexLayer.select("#text_female")
     .style("font-size", originalFont.fontSize)
     .style("font-weight", originalFont.fontWeight)
     .style("font-style", originalFont.fontStyle)
-    .style("fill", "#000000");
+    .style("fill", "#414042");
 
 
 // Define Sex group destinations
@@ -411,11 +462,13 @@ const sexPositions = {
 
 // Display Sex distribution
 function showSex(animateLabels = true) {
+    introLayer.style("display", "none");
+    coinLayer.style("display", null);
     activeTopic = "sex";
     selectedYear = nearestYear(selectedYear, availableYears[activeTopic]);
     updateModeNavigation();
     setTimelineEnabled(true);
-    raceLayer.style("display", "none");
+    fadeGroupOut(raceLayer);
     updateTopicFont("topic2");
     const data = datasets.sex.filter(
         d => String(d.Date) === String(selectedYear)
@@ -429,15 +482,12 @@ function showSex(animateLabels = true) {
     const groups = allocateCoins(data, selectedMode);
 
     // Hide wealth illustrations
-    svg.select("#_1_wealth_group")
-        .style("display", "none");
+    fadeGroupOut(svg.select("#_1_wealth_group"));
 
     // Timeline uses the available earnings years.
 
     // Show Sex illustrations
-    sexLayer
-        .style("display", null)
-        .raise();
+    revealGroup(sexLayer);
 
     // Fade in icons and group names
     if (animateLabels) {
@@ -448,7 +498,8 @@ function showSex(animateLabels = true) {
         .interrupt()
         .style("opacity", 0)
         .transition()
-        .duration(500)
+        .delay(timing.switchIcons)
+        .duration(timing.iconFade)
         .style("opacity", 1);
 
     // Fade in numerical labels
@@ -458,8 +509,8 @@ function showSex(animateLabels = true) {
         .interrupt()
         .style("opacity", 0)
         .transition()
-        .delay(500)
-        .duration(500)
+        .delay(timing.switchNumbers)
+        .duration(timing.numberFade)
         .style("opacity", 1);
 
     }
@@ -495,12 +546,12 @@ function showSex(animateLabels = true) {
     svg.select("#scale_line")
         .style("display", null);
 
-    moveCoins(animateLabels ? 1000 : 0);
+    moveCoins(animateLabels ? timing.switchMovement : 0);
 }
 
 // Activate Sex navigation
 svg.select("#topic2")
-    .on("click", () => showSex());
+    .on("click", () => navigateTopic("sex"));
 
 
 // Topic 3: import only the five names and five numerical labels.
@@ -521,13 +572,15 @@ const raceOriginalCenters = {
 for (const [group, p] of Object.entries(racePositions)) {
     for (const [kind, prefix] of [["name", "text"], ["value", "value"]]) {
         const id = `${prefix}_${p.suffix}`;
-        const source = raceSource.querySelector("#" + id);
+        const outlined = [...raceSource.querySelector("#_3_race_ethnisity").children].filter(el => el.localName === "g" && el.querySelector("path") && !el.querySelector("use"));
+        const source = raceSource.querySelector("#" + id) || (kind === "name" ? outlined[ ["Asian", "Hispanic", "Black", "White", "Other"].indexOf(group)] : null);
         if (!source) throw new Error(`Missing race SVG element: ${id}`);
         const clone = source.cloneNode(true);
         clone.id = `race_${kind}_${group.toLowerCase()}`;
         // Outlined names retain their original paths and positions.
         for (const el of [clone, ...clone.querySelectorAll("*")]) {
             el.removeAttribute("class");
+            if (kind === "name") el.setAttribute("fill", basicColor);
         }
         raceLayer.node().appendChild(clone);
         if (kind === "name") {
@@ -548,9 +601,11 @@ for (const [group, p] of Object.entries(racePositions)) {
         }
     }
 }
-raceLayer.style("display", "none");
+fadeGroupOut(raceLayer);
 
 function showRace(animateLabels = true) {
+    introLayer.style("display", "none");
+    coinLayer.style("display", null);
     activeTopic = "race";
     selectedYear = nearestYear(selectedYear, availableYears[activeTopic]);
     updateModeNavigation();
@@ -561,9 +616,9 @@ function showRace(animateLabels = true) {
         return;
     }
     const groups = allocateCoins(data, selectedMode);
-    svg.select("#_1_wealth_group").style("display", "none");
-    sexLayer.style("display", "none");
-    raceLayer.style("display", null).raise();
+    fadeGroupOut(svg.select("#_1_wealth_group"));
+    fadeGroupOut(sexLayer);
+    revealGroup(raceLayer);
     updateTopicFont("topic3");
     svg.select("#topic_line").style("display", null);
     svg.select("#scale_line").style("display", null);
@@ -580,13 +635,13 @@ function showRace(animateLabels = true) {
     });
     if (animateLabels) {
     raceLayer.selectAll('[id^="race_name_"]').interrupt().style("opacity", 0)
-        .transition().duration(500).style("opacity", 1);
+        .transition().delay(timing.switchIcons).duration(timing.iconFade).style("opacity", 1);
     raceLayer.selectAll('[id^="race_value_"]').interrupt().style("opacity", 0)
-        .transition().delay(500).duration(500).style("opacity", 1);
+        .transition().delay(timing.switchNumbers).duration(timing.numberFade).style("opacity", 1);
     }
-    moveCoins(animateLabels ? 1000 : 0);
+    moveCoins(animateLabels ? timing.switchMovement : 0);
 }
-svg.select("#topic3").on("click", () => showRace());
+svg.select("#topic3").on("click", () => navigateTopic("race"));
 
 // Shared timeline: wealth uses Q4; earnings use available annual records.
 const availableYears = Object.fromEntries(Object.entries(datasets).map(([topic, rows]) => {
@@ -599,24 +654,26 @@ function nearestYear(year, years) {
     return years.reduce((best, candidate) =>
         Math.abs(candidate - year) < Math.abs(best - year) ? candidate : best, years[0]);
 }
-const timeline = svg.select("#slider");
+const timeline = svg.select("#slider").empty() ? svg.select("#Timeline") : svg.select("#slider");
 const timelineLine = timeline.select("#line");
 const x1 = +timelineLine.attr("x1"), x2 = +timelineLine.attr("x2");
 const y = +timelineLine.attr("y1");
 const yearScale = d3.scaleLinear().domain([1990, 2025]).range([x1, x2]).clamp(true);
-timeline.select("#dots").style("display", "none");
+const trendDot = timeline.select("#dots").selectAll("circle").filter(function() { return +this.getAttribute("cx") < x1; });
+timeline.select("#dots").selectAll("circle").filter(function() { return +this.getAttribute("cx") >= x1; }).style("display", "none");
+trendDot.style("fill", "none").style("stroke", basicColor).style("stroke-width", 1.5);
 timeline.selectAll("circle.year-tick").data(d3.range(1990, 2026, 5)).join("circle")
     .attr("class", "year-tick").attr("cx", yearScale).attr("cy", y).attr("r", 2.5);
-const yearHandle = timeline.append("circle").attr("r", 5).attr("cy", y).style("fill", "black");
+const yearHandle = timeline.append("circle").attr("r", 5).attr("cy", y).style("fill", "#414042");
 const yearLabel = timeline.append("text").attr("y", y + 25).attr("text-anchor", "middle")
-    .style("font-size", "14px").style("fill", "black");
+    .style("font-size", "14px").style("fill", "#414042");
 function updateTimeline() {
     const years = availableYears[activeTopic] || [];
     timeline.selectAll("circle.year-tick")
-        .style("fill", d => years.includes(d) ? "black" : "#cccccc");
+        .style("fill", d => years.includes(d) ? "#414042" : "#cccccc");
     timeline.selectAll("#years text").each(function() {
         const label = d3.select(this);
-        const color = years.includes(Number(label.text().trim())) ? "black" : "#aaaaaa";
+        const color = (this.id === "trend" || this.id === "trend_button") ? basicColor : years.includes(Number(label.text().trim())) ? basicColor : "#aaaaaa";
         label.style("fill", color);
         label.selectAll("tspan").style("fill", color);
     });
@@ -625,6 +682,7 @@ function updateTimeline() {
         .style("display", selectedYear % 5 === 0 ? "none" : null);
 }
 function selectYear(x) {
+    hideSummary();
     if (!activeTopic) return;
     const years = availableYears[activeTopic];
     if (years.length < 2) return;
@@ -652,15 +710,22 @@ function updateModeNavigation() {
     svg.select("#scale_line").style("display", null);
 }
 function setMode(mode) {
+    if (!activeTopic) {
+        selectedMode = mode;
+        navigateTopic("wealth");
+        return;
+    }
     if (selectedMode === mode) return;
     selectedMode = mode;
     updateModeNavigation();
     if (activeTopic === "wealth") showWealth(false);
     else if (activeTopic === "sex") showSex(false);
     else if (activeTopic === "race") showRace(false);
+    showSummary(900);
 }
-svg.select("#scale1").on("click", () => setMode("group_share"));
-svg.select("#scale2").on("click", () => setMode("average_share"));
+svg.select("#scale1").on("click", () => setMode(selectedMode === "group_share" ? "average_share" : "group_share"));
+svg.selectAll("#icon_person, #scale_right").style("cursor", "pointer").on("click", () => setMode("average_share"));
+svg.selectAll("#icon_total, #scale_left").style("cursor", "pointer").on("click", () => setMode("group_share"));
 
 
 
@@ -671,3 +736,248 @@ function setTimelineEnabled(enabled) {
     updateTimeline();
 }
 setTimelineEnabled(false);
+
+
+// Historical trend: a read-only overlay, dismissed by the next click.
+const trendFont = window.getComputedStyle(svg.select("#topic1").node()).fontFamily;
+const trendLayer = svg.append("g").attr("id", "historical_trend").style("display", "none").style("pointer-events", "none");
+let trendVisible = false;
+function closeTrend() {
+    trendVisible = false;
+    trendDot.style("fill", "none");
+    trendLayer.interrupt("trend").transition("trend").duration(timing.trendFade).style("opacity",0).on("end", () => trendLayer.style("display","none"));
+}
+function showTrend() {
+    hideSummary();
+    if (!activeTopic || availableYears[activeTopic].length < 2) return;
+    const years = availableYears[activeTopic];
+    const rows = datasets[activeTopic].filter(d => {
+        const year = Number(String(d.Date).split(":")[0]);
+        return years.includes(year) && (activeTopic !== "wealth" || /:Q4$/.test(String(d.Date))) && Number.isFinite(d[selectedMode]);
+    }).map(d => ({year: Number(String(d.Date).split(":")[0]), group: d.group, value: d[selectedMode]}));
+    if (!rows.length) return;
+    trendLayer.selectAll("*").remove();
+    trendLayer.interrupt("trend").style("opacity",0).raise().style("display", null).style("font-family", trendFont).style("fill", basicColor);
+    trendVisible = true;
+    trendLayer.transition("trend").duration(timing.trendFade).style("opacity",1);
+    svg.select("#navigation").raise();
+    trendDot.style("fill", basicColor);
+    const left = 275, top = 132.75, width = 900, height = 499.5;
+    trendLayer.append("rect").attr("x", left).attr("y", top).attr("width", width * 0.95).attr("height", height).attr("fill", "#f5f5f5").attr("opacity", 0.90);
+    const g = trendLayer.append("g").attr("transform", `translate(${left+width*0.15},${top+height*0.22})`);
+    const w = width*0.61, h = height*0.62;
+    const x = d3.scaleLinear().domain(d3.extent(years)).range([0,w]);
+    const y = d3.scaleLinear().domain([Math.min(0,d3.min(rows,d=>d.value)),Math.max(10,d3.max(rows,d=>d.value))]).nice().range([h,0]);
+    const category = {wealth: "Wealth Group", sex: "Sex", race: "Race/Ethnicity"}[activeTopic];
+    const measure = selectedMode === "group_share" ? "Total Share" : "Per Person";
+    const heading = trendLayer.append("text").attr("x",left+width/2).attr("y",top+height*0.13).attr("text-anchor","middle");
+    heading.append("tspan").attr("font-size",21).text(category);
+    heading.append("tspan").attr("font-size",18).text(` — ${activeTopic === "wealth" ? "Wealth" : "Earnings"} distribution (${measure})`);
+    g.append("g").call(d3.axisLeft(y).ticks(5).tickFormat(d=>`${d}%`));
+    g.append("g").attr("transform",`translate(0,${h})`).call(d3.axisBottom(x).tickValues(years).tickFormat(d3.format("d")));
+    g.selectAll(".domain, .tick line").attr("stroke",basicColor);
+    g.selectAll(".tick text").attr("fill",basicColor).style("font-family",trendFont).style("font-size","13px");
+    const line = d3.line().x(d=>x(d.year)).y(d=>y(d.value));
+    const series = Array.from(d3.group(rows,d=>d.group), ([name,values])=>({name,values:values.sort((a,b)=>a.year-b.year)}));
+    const order = {wealth: ["Top 1%", "Next 9%", "Middle 40%", "Bottom 50%"], sex: ["Male", "Female"], race: ["White", "Hispanic", "Black", "Asian", "Other"]}[activeTopic];
+    series.sort((a,b) => (order.indexOf(a.name) < 0 ? 99 : order.indexOf(a.name)) - (order.indexOf(b.name) < 0 ? 99 : order.indexOf(b.name)));
+    g.selectAll("path.trend-series").data(series).join("path").attr("class","trend-series").attr("fill","none").attr("stroke",d=>groupColors[d.name] || basicColor).attr("stroke-width",3).attr("d",d=>line(d.values));
+    const legend = trendLayer.append("g").attr("transform",`translate(${left+width*0.78},${top+height*0.22})`);
+    series.forEach((d,i)=>{
+        legend.append("line").attr("x1",0).attr("x2",15).attr("y1",i*22).attr("y2",i*22).attr("stroke",groupColors[d.name] || basicColor).attr("stroke-width",3);
+        legend.append("text").attr("x",20).attr("y",i*22+4).attr("font-size",13).text(d.name);
+    });
+}
+// Capture closes the overlay before existing navigation handlers run.
+document.addEventListener("click", event => {
+    if (!trendVisible) return;
+    const trigger = document.getElementById("trend_button");
+    if ((trigger && trigger.contains(event.target)) || event.target.id === "trend_hit" || trendDot.nodes().includes(event.target)) {
+        closeTrend();
+        event.stopPropagation();
+    } else closeTrend();
+}, true);
+// Use the Illustrator button if exported; otherwise add a temporary one.
+let trendButton = svg.select("#trend");
+if (!trendButton.empty()) trendButton.attr("id", "trend_button");
+if (trendButton.empty()) {
+    trendButton = timeline.append("g").attr("id","trend_button").attr("transform",`translate(${x1-75},${y})`);
+    trendButton.append("rect").attr("x",-65).attr("y",-30).attr("width",120).attr("height",40).attr("fill","transparent");
+    trendButton.append("text").attr("y",-12).attr("text-anchor","middle").attr("fill",basicColor).style("font-family",trendFont).attr("font-size",14).text("Show trend");
+    trendButton.append("circle").attr("r",4).attr("fill","none").attr("stroke",basicColor);
+}
+trendButton.style("cursor","pointer").style("fill",basicColor).style("opacity",1).on("click",showTrend);
+trendButton.selectAll("tspan").style("fill",basicColor).style("opacity",1);
+trendDot.style("cursor","pointer").style("pointer-events","all").on("click",showTrend);
+if (trendButton.node().localName === "text") { const node = trendButton.node(); const raw = node.getBBox(); const m = timeline.node().getCTM().inverse().multiply(node.getCTM()); const p = new DOMPoint(raw.x,raw.y).matrixTransform(m); const b = {x:p.x,y:p.y,width:raw.width,height:raw.height}; timeline.append("rect").attr("id","trend_hit").attr("x",b.x-4).attr("y",b.y-4).attr("width",b.width+8).attr("height",b.height+25).attr("fill","transparent").style("cursor","pointer").on("click",showTrend); }
+
+// Intro: retain Illustrator positions, use explicit styles to avoid class conflicts.
+const introLayer = svg.append("g").attr("id", "intro_layer");
+const introArt = designs.intro.documentElement.querySelector("#_0_intro").cloneNode(true);
+introLayer.node().appendChild(introArt);
+introLayer.selectAll("text, tspan").attr("class", null).style("font-family", trendFont).style("font-size", "22px").style("fill", basicColor);
+const introNav = svg.selectAll("#Category, #Measure, #Sources");
+let openingTimer;
+let unlockTimer;
+let openingInProgress = false;
+function setIntroNavigation(enabled) {
+    introNav.interrupt("activate").style("pointer-events", null)
+        .transition("activate").duration(timing.navActivateFade).style("opacity", enabled ? 1 : 0.40);
+}
+function navigateTopic(topic) {
+    if (openingInProgress) return;
+    if (!activeTopic) {
+        introLayer.interrupt("intro").style("display", "none");
+        introNav.interrupt("intro");
+        timeline.interrupt("intro");
+        svg.select("#title").interrupt("intro").style("opacity", 1);
+        svg.select("#map").interrupt("intro").style("opacity", mapOpacity);
+        coinElements.interrupt("arrival").style("opacity", 1);
+        setIntroNavigation(true);
+    }
+    ({wealth: showWealth, sex: showSex, race: showRace})[topic]();
+    showSummary(timing.switchNumbers + timing.numberFade);
+}
+function startOpening() {
+    if (openingInProgress || activeTopic || Number(introLayer.style("opacity")) < 0.99) return;
+    openingInProgress = true;
+    introLayer.interrupt("intro").transition("intro").delay(timing.introExit).duration(timing.introExitFade).style("opacity",0)
+        .on("end", () => introLayer.style("display","none"));
+    // Temporarily prevent changes while the introductory sequence runs.
+    introNav.style("pointer-events","none");
+    coinLayer.style("display",null);
+    coinElements.interrupt("arrival").style("opacity",0)
+        .transition("arrival").delay(d => timing.coinStart + d.arrivalRank/(coinCount-1)*timing.coinSpread).duration(timing.coinFade).style("opacity",1);
+    openingTimer = setTimeout(() => {
+        showWealth(true, true);
+        setIntroNavigation(true);
+        introNav.style("pointer-events", "none");
+        timeline.style("pointer-events", "none");
+        unlockTimer = setTimeout(() => { openingInProgress = false; setIntroNavigation(true); setTimelineEnabled(true); }, Math.max(timing.numbers-timing.groups+timing.numberFade, 2500));
+        showSummary(timing.numbers - timing.groups + timing.numberFade);
+    }, timing.groups);
+}
+introLayer.selectAll("path").attr("class", null).style("fill", basicColor).style("cursor", "pointer").on("click", startOpening);
+function showIntro() {
+    hideSummary();
+    closeTrend(); clearTimeout(movementTimer); clearTimeout(openingTimer); clearTimeout(unlockTimer); simulation.stop();
+    openingInProgress = false;
+    activeTopic = null;
+    selectedYear = 2025;
+    selectedMode = "group_share";
+    updateTopicFont(null);
+    setIntroNavigation(false);
+    updateScaleFont("scale1", true);
+    currentScaleLabel = null;
+    svg.select("#scale1").text("");
+    svg.selectAll("#scale_left, #scale_right").interrupt("measure").style("fill","white").style("stroke",basicColor);
+    coinElements.interrupt("arrival").interrupt("coin-color").style("opacity",1)
+        .style("--coin-base", "#feb122").style("--coin-highlight", "#ffc739");
+    coins.forEach((d,i) => { Object.assign(d, initialLayout.points[i]); d.vx = d.vy = 0; d.group = null; });
+    coinElements.attr("width",initialLayout.size).attr("height",initialLayout.size).attr("x",d=>d.x-initialLayout.size/2).attr("y",d=>d.y-initialLayout.size/2);
+    coinLayer.style("display", "none");
+    svg.select("#_1_wealth_group").style("display", "none");
+    sexLayer.interrupt("group").style("display", "none"); raceLayer.interrupt("group").style("display", "none");
+    svg.select("#topic_line").interrupt("nav").style("display", "none");
+    setTimelineEnabled(false);
+    svg.select("#title").interrupt("intro").style("opacity",0).transition("intro").delay(timing.title).duration(timing.titleFade).style("opacity",1);
+    svg.select("#map").interrupt("intro").style("opacity",0).transition("intro").delay(timing.map).duration(timing.mapFade).style("opacity",mapOpacity);
+    introLayer.interrupt("intro").style("display", null).style("opacity",0).raise()
+        .transition("intro").delay(timing.introduction).duration(timing.introFade).style("opacity",1);
+    introNav.interrupt("activate").interrupt("intro").style("opacity",0).transition("intro").delay(timing.introduction).duration(timing.introNavFade).style("opacity",0.65);
+    timeline.interrupt("intro").style("opacity",0).transition("intro").delay(timing.introduction).duration(timing.introNavFade).style("opacity",0.35);
+}
+svg.select("#title").style("cursor", "pointer").on("click", showIntro);
+svg.selectAll("#topic1, #topic2, #topic3").style("cursor", "pointer");
+// Narrative summaries: coordinates are in the original SVG viewBox.
+const summaryCopy = {
+    wealth: {
+        group_share: {x: 395, y: 365, w: 355, text: "The wealthiest 10% of households hold more than two-thirds of America's household wealth, a larger share than in earlier decades."},
+        average_share: {x: 565, y: 405, w: 375, text: "The average household in the top 1% holds more than 500 times as much net wealth as one in the bottom 50%. The gap has widened over time."}
+    },
+    sex: {
+        group_share: {x: 540, y: 240, w: 400, text: "Men still account for around 60% of total personal earnings, although the gap has narrowed over time."},
+        average_share: {x: 540, y: 240, w: 400, text: "Male earners earn approximately 40% more than female earners on average, down from 70% in 2000."}
+    },
+    race: {
+        group_share: {x: 530, y: 325, w: 360, text: "White earners accounted for nearly 80% of total earnings in 2000. Their share has declined as other groups' shares have grown."},
+        average_share: {x: 610, y: 325, w: 360, text: "Average earnings vary considerably across racial and ethnic groups. The highest average is around 77% above the lowest in 2025."}
+    }
+};
+const summaryLayer = svg.append("g").attr("id", "narrative_summary")
+    .style("pointer-events", "none").style("display", "none");
+function hideSummary() {
+    summaryLayer.interrupt("summary").transition("summary").duration(timing.summaryExitFade)
+        .style("opacity", 0).on("end", () => summaryLayer.style("display", "none"));
+}
+function showSummary(delay = 0) {
+    const item = summaryCopy[activeTopic]?.[selectedMode];
+    if (!item) return;
+    summaryLayer.interrupt("summary").selectAll("*").remove();
+    summaryLayer.raise().style("display", null).style("opacity", 0);
+    const bg = summaryLayer.append("rect").attr("fill", "white").attr("fill-opacity", timing.summaryOpacity);
+    const text = summaryLayer.append("text").attr("x", item.x).attr("y", item.y)
+        .style("font-family", trendFont).style("font-size", "18px").style("fill", basicColor);
+    let line = [], row = 0;
+    let span = text.append("tspan").attr("x", item.x).attr("dy", 0);
+    for (const word of item.text.split(/\s+/)) {
+        line.push(word); span.text(line.join(" "));
+        if (span.node().getComputedTextLength() > item.w && line.length > 1) {
+            line.pop(); span.text(line.join(" ")); line = [word];
+            span = text.append("tspan").attr("x", item.x).attr("dy", "1.25em").text(word);
+        }
+    }
+    const b = text.node().getBBox();
+    bg.attr("x", b.x-7).attr("y", b.y-5).attr("width", b.width+14).attr("height", b.height+10);
+    summaryLayer.transition("summary").delay(delay + timing.summaryDelay).duration(timing.summaryFade).style("opacity", 1);
+    svg.select("#navigation").raise();
+}
+// Hide on any click; category/measure handlers then schedule the new summary.
+document.addEventListener("click", hideSummary, true);
+
+showIntro();
+
+// Official data source links.
+for (const [id, url] of Object.entries({source_1: "https://www.federalreserve.gov/releases/z1/dataviz/dfa/", source_2: "https://www.census.gov/data/datasets/time-series/demo/cps/cps-asec.html"})) {
+    svg.select(`#${id}`).style("cursor", "pointer").on("click", () => window.open(url, "_blank", "noopener,noreferrer"));
+}
+
+// Navigation explanations: a single reusable, noninteractive HTML tooltip.
+const tooltip = d3.select("body").append("div")
+    .attr("role", "tooltip").attr("id", "navigation-tooltip")
+    .style("position", "fixed").style("z-index", "1000")
+    .style("pointer-events", "none").style("opacity", 0)
+    .style("max-width", "245px").style("padding", "9px 12px")
+    .style("background", "#fafafa").style("border", "1px solid #dedede")
+    .style("border-radius", "4px").style("color", basicColor)
+    .style("font-family", trendFont).style("font-size", "12px")
+    .style("line-height", "1.4");
+function hideTooltip() {
+    tooltip.interrupt("tooltip").transition("tooltip")
+        .duration(timing.tooltipFade).style("opacity", 0);
+}
+function bindTooltip(selector, message) {
+    svg.selectAll(selector)
+        .on("mouseenter.tooltip", function(event) {
+            if (openingInProgress) return;
+            tooltip.interrupt("tooltip").style("opacity", 0)
+                .text(typeof message === "function" ? message() : message);
+            const b = this.getBoundingClientRect();
+            const t = tooltip.node().getBoundingClientRect();
+            tooltip.style("left", Math.max(8, Math.min(b.right + 12, innerWidth - t.width - 8)) + "px")
+                .style("top", Math.max(8, Math.min(b.top, innerHeight - t.height - 8)) + "px")
+                .transition("tooltip").delay(timing.tooltipDelay)
+                .duration(timing.tooltipFade).style("opacity", 1);
+        })
+        .on("mouseleave.tooltip click.tooltip", hideTooltip);
+}
+const totalHelp = "Compares the combined monetary amount of each group.";
+const personHelp = "Compares average amounts across groups, regardless of group size.";
+bindTooltip("#topic1", "Distribution of household net worth across wealth groups.");
+bindTooltip("#topic2", "Distribution of annual personal earnings by sex.");
+bindTooltip("#topic3", "Distribution of annual personal earnings by racial and ethnic group.");
+bindTooltip("#icon_total, #scale_left", totalHelp);
+bindTooltip("#icon_person, #scale_right", personHelp);
+bindTooltip("#scale1", () => selectedMode === "group_share" ? totalHelp : personHelp);
+bindTooltip("#trend_button, #trend_hit", "View trends across all available years.");
+bindTooltip("#title", "Return to the introduction.");
