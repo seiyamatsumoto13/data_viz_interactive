@@ -39,3 +39,16 @@ html, body {
     font-size: 48px;
     fill: black;
 }
+
+/* Gentle opacity pulse for the introduction arrow. */
+@keyframes intro-breathe {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.28; }
+}
+.intro-start-pulse {
+    animation: intro-breathe 2.4s ease-in-out 10s infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+    .intro-start-pulse { animation: none; }
+}
+#scale1 { cursor: default; }

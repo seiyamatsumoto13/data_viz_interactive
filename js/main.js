@@ -225,9 +225,11 @@ function updateScaleFont(selected, immediate = false) {
     if (!immediate && currentScaleLabel === selected) return;
     currentScaleLabel = selected;
     const total = selected === "scale1";
+    svg.select("#measure_hit_total").style("display", total ? "none" : null);
+    svg.select("#measure_hit_person").style("display", total ? null : "none");
     const label = svg.select("#scale1").interrupt("measure");
     const write = () => label.text(total ? "Total Share" : "Per Person").attr("transform",null)
-        .attr("x",total ? 49.09 : 144.06).attr("y",401.41).attr("text-anchor",total ? "start" : "middle");
+        .attr("x",total ? 49.09 : 134.06).attr("y",401.41).attr("text-anchor",total ? "start" : "middle");
     if (immediate) write().style("opacity",1);
     else label.transition("measure").duration(timing.measureFade).style("opacity",0).on("end", () => {
         write().transition("measure").duration(timing.measureFade).style("opacity",1);
@@ -262,11 +264,61 @@ function allocateCoins(data, mode) {
 let selectedYear = 2025;
 let selectedMode = "group_share";
 let activeTopic = null;
-let movementTimer;
+let movementTimer, movementSoundTimer, arrivalSoundTimer;
+const soundLead = 100;
+// Recorded coin sound; M toggles audio on or off.
+let coinAudio, coinBuffer, coinLoad, coinMaster, coinMuted = false, previousGroups = null;
+function unlockCoinAudio() {
+    if (coinMuted) return;
+    try {
+        const Audio = window.AudioContext || window.webkitAudioContext;
+        if (!Audio) return;
+        if (!coinAudio) {
+            coinAudio = new Audio();
+            coinMaster = coinAudio.createGain();
+            coinMaster.gain.value = 1;
+            coinMaster.connect(coinAudio.destination);
+        }
+        if (coinAudio.state === "suspended") coinAudio.resume().catch(() => {});
+        coinLoad ||= fetch("data/coin.wav")
+            .then(r => { if (!r.ok) throw new Error("Coin audio unavailable"); return r.arrayBuffer(); })
+            .then(bytes => coinAudio.decodeAudioData(bytes))
+            .then(buffer => { coinBuffer = buffer; })
+            .catch(error => { console.warn(error); coinLoad = null; });
+    } catch (_) { /* Audio is optional. */ }
+}
+document.addEventListener("pointerdown", unlockCoinAudio, true);
+document.addEventListener("keydown", event => {
+    if (event.key.toLowerCase() === "m" && !event.repeat) {
+        coinMuted = !coinMuted;
+        if (!coinMuted) unlockCoinAudio();
+        if (coinMaster) coinMaster.gain.value = coinMuted ? 0 : 1;
+    }
+});
+function playCoinSound(changed, arrival = false) {
+    if (coinMuted || !coinAudio || !coinBuffer || coinAudio.state !== "running" || changed === 0) return;
+    const count = arrival ? 24 : changed < 80 ? 3 : changed < 350 ? 7 : 13;
+    const spacing = arrival ? 0.11 : 0.075;
+    const now = coinAudio.currentTime;
+    for (let i = 0; i < count; i++) {
+        const source = coinAudio.createBufferSource();
+        const gain = coinAudio.createGain();
+        source.buffer = coinBuffer;
+        source.playbackRate.value = 0.94 + Math.random() * 0.12;
+        gain.gain.value = (0.10 + Math.random() * 0.04) / Math.sqrt(count / 3) * (arrival ? 1.65 : 1);
+        source.connect(gain).connect(coinMaster);
+        source.start(now + i * spacing + (i ? Math.random() * 0.035 : 0), 0.025);
+    }
+}
 function moveCoins(delay = 1000) {
     clearTimeout(movementTimer);
+    clearTimeout(movementSoundTimer);
     simulation.stop();
+    const changed = previousGroups ? coins.filter((d,i) => d.group !== previousGroups[i]).length : coinCount;
+    if (delay > soundLead) movementSoundTimer = setTimeout(() => playCoinSound(changed), delay - soundLead);
+    else playCoinSound(changed);
     movementTimer = setTimeout(() => {
+        previousGroups = coins.map(d => d.group);
         updateCoinColors();
         coinElements.attr("width", coinSize).attr("height", coinSize);
         coins.forEach(d => { d.vx = d.vy = 0; });
@@ -682,6 +734,7 @@ function updateTimeline() {
         .style("display", selectedYear % 5 === 0 ? "none" : null);
 }
 function selectYear(x) {
+    if (trendVisible) return;
     hideSummary();
     if (!activeTopic) return;
     const years = availableYears[activeTopic];
@@ -699,7 +752,7 @@ timeline.append("rect").attr("x", x1 - 10).attr("y", y - 24)
     .attr("width", x2 - x1 + 20).attr("height", 40).style("fill", "transparent")
     .style("cursor", "pointer")
     .on("click", event => selectYear(d3.pointer(event, timeline.node())[0]))
-    .call(d3.drag().container(() => timeline.node()).on("start drag", event => selectYear(event.x)));
+    .call(d3.drag().filter(event => !trendVisible && !event.ctrlKey && !event.button).container(() => timeline.node()).on("start drag", event => selectYear(event.x)));
 updateTimeline();
 
 updateScaleFont("scale1");
@@ -710,6 +763,7 @@ function updateModeNavigation() {
     svg.select("#scale_line").style("display", null);
 }
 function setMode(mode) {
+    if (openingInProgress) return;
     if (!activeTopic) {
         selectedMode = mode;
         navigateTopic("wealth");
@@ -723,11 +777,19 @@ function setMode(mode) {
     else if (activeTopic === "race") showRace(false);
     showSummary(900);
 }
-svg.select("#scale1").on("click", () => setMode(selectedMode === "group_share" ? "average_share" : "group_share"));
-svg.selectAll("#icon_person, #scale_right").style("cursor", "pointer").on("click", () => setMode("average_share"));
-svg.selectAll("#icon_total, #scale_left").style("cursor", "pointer").on("click", () => setMode("group_share"));
-
-
+// Larger invisible targets around the inactive icon and its white dot.
+const measureGroup = svg.select("#scale_left").node().parentNode;
+for (const [id, x, width, mode] of [
+    ["measure_hit_total", 37, 68, "group_share"],
+    ["measure_hit_person", 119, 62, "average_share"]
+]) {
+    d3.select(measureGroup).append("rect").attr("id", id)
+        .attr("x", x).attr("y", 342).attr("width", width).attr("height", 49)
+        .attr("fill", "transparent").style("cursor", "pointer")
+        .on("click", () => setMode(mode));
+}
+svg.select("#measure_hit_total").style("display", "none");
+svg.select("#scale1").style("cursor", "default");
 
 function setTimelineEnabled(enabled) {
     const interactive = enabled && (availableYears[activeTopic] || []).length > 1;
@@ -788,14 +850,13 @@ function showTrend() {
         legend.append("text").attr("x",20).attr("y",i*22+4).attr("font-size",13).text(d.name);
     });
 }
-// Capture closes the overlay before existing navigation handlers run.
+// Consume the next click anywhere, including the timeline, before navigation.
 document.addEventListener("click", event => {
     if (!trendVisible) return;
-    const trigger = document.getElementById("trend_button");
-    if ((trigger && trigger.contains(event.target)) || event.target.id === "trend_hit" || trendDot.nodes().includes(event.target)) {
-        closeTrend();
-        event.stopPropagation();
-    } else closeTrend();
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    closeTrend();
+    hideTooltip();
 }, true);
 // Use the Illustrator button if exported; otherwise add a temporary one.
 let trendButton = svg.select("#trend");
@@ -841,6 +902,8 @@ function navigateTopic(topic) {
 function startOpening() {
     if (openingInProgress || activeTopic || Number(introLayer.style("opacity")) < 0.99) return;
     openingInProgress = true;
+    unlockCoinAudio();
+    introLayer.selectAll("path").classed("intro-start-pulse", false);
     introLayer.interrupt("intro").transition("intro").delay(timing.introExit).duration(timing.introExitFade).style("opacity",0)
         .on("end", () => introLayer.style("display","none"));
     // Temporarily prevent changes while the introductory sequence runs.
@@ -857,12 +920,14 @@ function startOpening() {
         showSummary(timing.numbers - timing.groups + timing.numberFade);
     }, timing.groups);
 }
-introLayer.selectAll("path").attr("class", null).style("fill", basicColor).style("cursor", "pointer").on("click", startOpening);
+introLayer.selectAll("path").attr("class", "intro-start-pulse").style("fill", basicColor).style("cursor", "pointer").on("click", startOpening);
 function showIntro() {
     hideSummary();
-    closeTrend(); clearTimeout(movementTimer); clearTimeout(openingTimer); clearTimeout(unlockTimer); simulation.stop();
+    closeTrend(); clearTimeout(movementTimer); clearTimeout(movementSoundTimer); clearTimeout(arrivalSoundTimer); clearTimeout(openingTimer); clearTimeout(unlockTimer); simulation.stop();
     openingInProgress = false;
+    introLayer.selectAll("path").classed("intro-start-pulse", false);
     activeTopic = null;
+    previousGroups = null;
     selectedYear = 2025;
     selectedMode = "group_share";
     updateTopicFont(null);
@@ -883,7 +948,8 @@ function showIntro() {
     svg.select("#title").interrupt("intro").style("opacity",0).transition("intro").delay(timing.title).duration(timing.titleFade).style("opacity",1);
     svg.select("#map").interrupt("intro").style("opacity",0).transition("intro").delay(timing.map).duration(timing.mapFade).style("opacity",mapOpacity);
     introLayer.interrupt("intro").style("display", null).style("opacity",0).raise()
-        .transition("intro").delay(timing.introduction).duration(timing.introFade).style("opacity",1);
+        .transition("intro").delay(timing.introduction).duration(timing.introFade).style("opacity",1)
+        .on("end", () => introLayer.selectAll("path").classed("intro-start-pulse", true));
     introNav.interrupt("activate").interrupt("intro").style("opacity",0).transition("intro").delay(timing.introduction).duration(timing.introNavFade).style("opacity",0.65);
     timeline.interrupt("intro").style("opacity",0).transition("intro").delay(timing.introduction).duration(timing.introNavFade).style("opacity",0.35);
 }
@@ -937,6 +1003,11 @@ document.addEventListener("click", hideSummary, true);
 
 showIntro();
 
+// Simplify source labels while retaining the original positions and links.
+const sourceSize = parseFloat(getComputedStyle(svg.select("#sources_text").node()).fontSize) || 14;
+svg.select("#source_1").text("Federal Reserve").style("font-size", `${sourceSize + 2}px`);
+svg.select("#source_2").text("U.S. Census Bureau").style("font-size", `${sourceSize + 2}px`)
+    .attr("transform", "translate(48.19 534.03)");
 // Official data source links.
 for (const [id, url] of Object.entries({source_1: "https://www.federalreserve.gov/releases/z1/dataviz/dfa/", source_2: "https://www.census.gov/data/datasets/time-series/demo/cps/cps-asec.html"})) {
     svg.select(`#${id}`).style("cursor", "pointer").on("click", () => window.open(url, "_blank", "noopener,noreferrer"));
@@ -976,8 +1047,11 @@ const personHelp = "Compares average amounts across groups, regardless of group 
 bindTooltip("#topic1", "Distribution of household net worth across wealth groups.");
 bindTooltip("#topic2", "Distribution of annual personal earnings by sex.");
 bindTooltip("#topic3", "Distribution of annual personal earnings by racial and ethnic group.");
-bindTooltip("#icon_total, #scale_left", totalHelp);
-bindTooltip("#icon_person, #scale_right", personHelp);
+bindTooltip("#measure_hit_total", totalHelp);
+bindTooltip("#measure_hit_person", personHelp);
 bindTooltip("#scale1", () => selectedMode === "group_share" ? totalHelp : personHelp);
 bindTooltip("#trend_button, #trend_hit", "View trends across all available years.");
 bindTooltip("#title", "Return to the introduction.");
+
+bindTooltip("#source_1", "Distributional Financial Accounts (DFA)");
+bindTooltip("#source_2", "Current Population Survey — Annual Social and Economic Supplement (CPS ASEC)");
