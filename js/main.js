@@ -1,3 +1,6 @@
+// -----------------------------------------------------------------------------
+// 1. Animation settings and initial setup
+// -----------------------------------------------------------------------------
 // Animation settings (milliseconds). Adjust these to taste.
 const timing = {
     title: 300, titleFade: 600,
@@ -30,7 +33,6 @@ const datasets = {
     race: await d3.json("data/topic3.json", { cache: "no-store" })
 };
 
-console.log("Loaded datasets:", datasets);
 
 // Import the initial SVG
 const svgNode = designs.wealth.documentElement;
@@ -58,7 +60,9 @@ svg.select("#topic_line")
     .style("display", "none");
 
 
-
+// -----------------------------------------------------------------------------
+// 2. Coin layout, colors and simulation
+// -----------------------------------------------------------------------------
 // Select the US map
 const map = svg.select("#map").node();
 const bounds = map.getBBox();
@@ -123,8 +127,6 @@ function updateCoinColors() {
         .style("--coin-highlight", d => d3.interpolateRgb(groupColors[d.group] || "#feb122", "#ffffff")(0.30));
 }
 
-// Confirm the number of coins
-console.log("Number of coins:", coins.length);
 
 // Create force simulation
 const simulation = d3.forceSimulation(coins)
@@ -140,6 +142,9 @@ const simulation = d3.forceSimulation(coins)
     })
     .stop();
 
+// -----------------------------------------------------------------------------
+// 3. Wealth artwork and navigation labels
+// -----------------------------------------------------------------------------
 // Define wealth group destinations
 const wealthPositions = {
     "Top 1%": {
@@ -237,6 +242,9 @@ function updateScaleFont(selected, immediate = false) {
     svg.select("#scale_left").interrupt("measure").transition("measure").duration(timing.measureFade).style("fill",total ? basicColor : "white").style("stroke",basicColor);
     svg.select("#scale_right").interrupt("measure").transition("measure").duration(timing.measureFade).style("fill",total ? "white" : basicColor).style("stroke",basicColor);
 }
+// -----------------------------------------------------------------------------
+// 4. Coin allocation, audio and movement
+// -----------------------------------------------------------------------------
 // Allocate 1000 coins based on percentages
 function allocateCoins(data, mode) {
     if (data.some(d => !Number.isFinite(d[mode]))) {
@@ -264,7 +272,7 @@ function allocateCoins(data, mode) {
 let selectedYear = 2025;
 let selectedMode = "group_share";
 let activeTopic = null;
-let movementTimer, movementSoundTimer, arrivalSoundTimer;
+let movementTimer, movementSoundTimer;
 const soundLead = 100;
 // Recorded coin sound; M toggles audio on or off.
 let coinAudio, coinBuffer, coinLoad, coinMaster, coinMuted = false, previousGroups = null;
@@ -295,17 +303,17 @@ document.addEventListener("keydown", event => {
         if (coinMaster) coinMaster.gain.value = coinMuted ? 0 : 1;
     }
 });
-function playCoinSound(changed, arrival = false) {
+function playCoinSound(changed) {
     if (coinMuted || !coinAudio || !coinBuffer || coinAudio.state !== "running" || changed === 0) return;
-    const count = arrival ? 24 : changed < 80 ? 3 : changed < 350 ? 7 : 13;
-    const spacing = arrival ? 0.11 : 0.075;
+    const count = changed < 80 ? 3 : changed < 350 ? 7 : 13;
+    const spacing = 0.075;
     const now = coinAudio.currentTime;
     for (let i = 0; i < count; i++) {
         const source = coinAudio.createBufferSource();
         const gain = coinAudio.createGain();
         source.buffer = coinBuffer;
         source.playbackRate.value = 0.94 + Math.random() * 0.12;
-        gain.gain.value = (0.10 + Math.random() * 0.04) / Math.sqrt(count / 3) * (arrival ? 1.65 : 1);
+        gain.gain.value = (0.10 + Math.random() * 0.04) / Math.sqrt(count / 3);
         source.connect(gain).connect(coinMaster);
         source.start(now + i * spacing + (i ? Math.random() * 0.035 : 0), 0.025);
     }
@@ -340,6 +348,9 @@ function revealGroup(layer) {
     svg.select("#navigation").raise();
     return result;
 }
+// -----------------------------------------------------------------------------
+// 5. Wealth group view
+// -----------------------------------------------------------------------------
 // Display wealth distribution
 function showWealth(animateLabels = true, opening = false) {
     introLayer.style("display", "none");
@@ -434,7 +445,9 @@ svg.select("#topic1")
     .on("click", () => navigateTopic("wealth"));
 
 
-
+// -----------------------------------------------------------------------------
+// 6. Sex view
+// -----------------------------------------------------------------------------
 // Import topic2 Sex illustrations
 const sexSource = designs.sex.documentElement;
 
@@ -463,15 +476,6 @@ sexElementIds.forEach(id => {
 sexLayer.selectAll("#icon_male, #icon_female, #icon_male *, #icon_female *").style("fill", basicColor);
 sexLayer.selectAll("#value_male, #value_female").attr("class", null).style("font-family", "Kavivanar-Regular, Kavivanar, cursive").style("font-size", "48px").style("fill", basicColor);
 fadeGroupOut(sexLayer);
-
-// // Fix Sex labels while preserving the original font
-// sexLayer.select("#text_male")
-//     .text("Male")
-//     .style("fill", "#414042");
-
-// sexLayer.select("#text_female")
-//     .text("Female")
-//     .style("fill", "#414042");
 
 // Get the original font style from Topic 1
 const originalLabel = d3.select("#text_top1");
@@ -606,6 +610,9 @@ svg.select("#topic2")
     .on("click", () => navigateTopic("sex"));
 
 
+// -----------------------------------------------------------------------------
+// 7. Race and ethnicity view
+// -----------------------------------------------------------------------------
 // Topic 3: import only the five names and five numerical labels.
 const raceSource = designs.race.documentElement;
 const raceLayer = svg.append("g").attr("id", "race_layer");
@@ -695,6 +702,9 @@ function showRace(animateLabels = true) {
 }
 svg.select("#topic3").on("click", () => navigateTopic("race"));
 
+// -----------------------------------------------------------------------------
+// 8. Timeline and measure controls
+// -----------------------------------------------------------------------------
 // Shared timeline: wealth uses Q4; earnings use available annual records.
 const availableYears = Object.fromEntries(Object.entries(datasets).map(([topic, rows]) => {
     const years = rows.filter(d => topic !== "wealth" || /:Q4$/.test(String(d.Date)))
@@ -800,6 +810,9 @@ function setTimelineEnabled(enabled) {
 setTimelineEnabled(false);
 
 
+// -----------------------------------------------------------------------------
+// 9. Historical trend chart
+// -----------------------------------------------------------------------------
 // Historical trend: a read-only overlay, dismissed by the next click.
 const trendFont = window.getComputedStyle(svg.select("#topic1").node()).fontFamily;
 const trendLayer = svg.append("g").attr("id", "historical_trend").style("display", "none").style("pointer-events", "none");
@@ -872,6 +885,9 @@ trendButton.selectAll("tspan").style("fill",basicColor).style("opacity",1);
 trendDot.style("cursor","pointer").style("pointer-events","all").on("click",showTrend);
 if (trendButton.node().localName === "text") { const node = trendButton.node(); const raw = node.getBBox(); const m = timeline.node().getCTM().inverse().multiply(node.getCTM()); const p = new DOMPoint(raw.x,raw.y).matrixTransform(m); const b = {x:p.x,y:p.y,width:raw.width,height:raw.height}; timeline.append("rect").attr("id","trend_hit").attr("x",b.x-4).attr("y",b.y-4).attr("width",b.width+8).attr("height",b.height+25).attr("fill","transparent").style("cursor","pointer").on("click",showTrend); }
 
+// -----------------------------------------------------------------------------
+// 10. Introduction and opening animation
+// -----------------------------------------------------------------------------
 // Intro: retain Illustrator positions, use explicit styles to avoid class conflicts.
 const introLayer = svg.append("g").attr("id", "intro_layer");
 const introArt = designs.intro.documentElement.querySelector("#_0_intro").cloneNode(true);
@@ -923,7 +939,7 @@ function startOpening() {
 introLayer.selectAll("path").attr("class", "intro-start-pulse").style("fill", basicColor).style("cursor", "pointer").on("click", startOpening);
 function showIntro() {
     hideSummary();
-    closeTrend(); clearTimeout(movementTimer); clearTimeout(movementSoundTimer); clearTimeout(arrivalSoundTimer); clearTimeout(openingTimer); clearTimeout(unlockTimer); simulation.stop();
+    closeTrend(); clearTimeout(movementTimer); clearTimeout(movementSoundTimer); clearTimeout(openingTimer); clearTimeout(unlockTimer); simulation.stop();
     openingInProgress = false;
     introLayer.selectAll("path").classed("intro-start-pulse", false);
     activeTopic = null;
@@ -955,6 +971,9 @@ function showIntro() {
 }
 svg.select("#title").style("cursor", "pointer").on("click", showIntro);
 svg.selectAll("#topic1, #topic2, #topic3").style("cursor", "pointer");
+// -----------------------------------------------------------------------------
+// 11. Narrative summaries
+// -----------------------------------------------------------------------------
 // Narrative summaries: coordinates are in the original SVG viewBox.
 const summaryCopy = {
     wealth: {
@@ -984,7 +1003,7 @@ function showSummary(delay = 0) {
     const bg = summaryLayer.append("rect").attr("fill", "white").attr("fill-opacity", timing.summaryOpacity);
     const text = summaryLayer.append("text").attr("x", item.x).attr("y", item.y)
         .style("font-family", trendFont).style("font-size", "18px").style("fill", basicColor);
-    let line = [], row = 0;
+    let line = [];
     let span = text.append("tspan").attr("x", item.x).attr("dy", 0);
     for (const word of item.text.split(/\s+/)) {
         line.push(word); span.text(line.join(" "));
@@ -1001,8 +1020,10 @@ function showSummary(delay = 0) {
 // Hide on any click; category/measure handlers then schedule the new summary.
 document.addEventListener("click", hideSummary, true);
 
-showIntro();
 
+// -----------------------------------------------------------------------------
+// 12. Data sources and tooltips
+// -----------------------------------------------------------------------------
 // Simplify source labels while retaining the original positions and links.
 const sourceSize = parseFloat(getComputedStyle(svg.select("#sources_text").node()).fontSize) || 14;
 svg.select("#source_1").text("Federal Reserve").style("font-size", `${sourceSize + 2}px`);
@@ -1055,3 +1076,6 @@ bindTooltip("#title", "Return to the introduction.");
 
 bindTooltip("#source_1", "Distributional Financial Accounts (DFA)");
 bindTooltip("#source_2", "Current Population Survey — Annual Social and Economic Supplement (CPS ASEC)");
+
+// Start the visualization after all layers and controls are ready.
+showIntro();
